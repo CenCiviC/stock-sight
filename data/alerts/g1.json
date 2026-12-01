@@ -1,23 +1,7 @@
 {
-  "scannedAt": "2026-11-27T18:22:17.013Z",
-  "scanDateET": "2026-11-27",
+  "scannedAt": "2026-12-01T21:08:02.208Z",
+  "scanDateET": "2026-12-01",
   "total": 5000,
-  "count": 1,
-  "alerts": [
-    {
-      "symbol": "CVNA",
-      "close": 70.18,
-      "ema9": 68.7278,
-      "ema21": 68.5842,
-      "atrPct": 6.01,
-      "declinePct": 44.1,
-      "baseDays": 168,
-      "extPct": 2.33,
-      "belowDays": 1,
-      "atrRank252": 68.2,
-      "vexp63": 0.89,
-      "votes": 1,
-      "gcDays": null
-    }
-  ]
+  "count": 0,
+  "alerts": []
 }
