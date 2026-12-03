@@ -1,7 +1,38 @@
 {
-  "scannedAt": "2026-12-01T21:08:02.208Z",
-  "scanDateET": "2026-12-01",
+  "scannedAt": "2026-12-03T05:11:11.507Z",
+  "scanDateET": "2026-12-02",
   "total": 5000,
-  "count": 0,
-  "alerts": []
+  "count": 2,
+  "alerts": [
+    {
+      "symbol": "BELFA",
+      "close": 182.47,
+      "ema9": 174.751,
+      "ema21": 174.3346,
+      "atrPct": 7.34,
+      "declinePct": 49.3,
+      "baseDays": 251,
+      "extPct": 4.67,
+      "belowDays": 39,
+      "atrRank252": 91.6,
+      "vexp63": 0.43,
+      "votes": 2,
+      "gcDays": null
+    },
+    {
+      "symbol": "BELFB",
+      "close": 228.42,
+      "ema9": 220.4106,
+      "ema21": 220.0898,
+      "atrPct": 7.33,
+      "declinePct": 44.7,
+      "baseDays": 251,
+      "extPct": 3.78,
+      "belowDays": 37,
+      "atrRank252": 95.2,
+      "vexp63": 0.54,
+      "votes": 2,
+      "gcDays": null
+    }
+  ]
 }

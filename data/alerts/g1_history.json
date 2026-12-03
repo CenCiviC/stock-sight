@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-01T21:08:02.210Z",
+  "updatedAt": "2026-12-03T05:11:11.508Z",
   "keepDays": 120,
   "entries": [
+    {
+      "symbol": "BELFA",
+      "close": 182.47,
+      "ema9": 174.751,
+      "ema21": 174.3346,
+      "atrPct": 7.34,
+      "declinePct": 49.3,
+      "baseDays": 251,
+      "extPct": 4.67,
+      "belowDays": 39,
+      "atrRank252": 91.6,
+      "vexp63": 0.43,
+      "votes": 2,
+      "gcDays": null,
+      "signalDate": "2026-12-02"
+    },
+    {
+      "symbol": "BELFB",
+      "close": 228.42,
+      "ema9": 220.4106,
+      "ema21": 220.0898,
+      "atrPct": 7.33,
+      "declinePct": 44.7,
+      "baseDays": 251,
+      "extPct": 3.78,
+      "belowDays": 37,
+      "atrRank252": 95.2,
+      "vexp63": 0.54,
+      "votes": 2,
+      "gcDays": null,
+      "signalDate": "2026-12-02"
+    },
     {
       "symbol": "CVNA",
       "close": 70.18,
@@ -614,23 +646,6 @@
       "votes": 2,
       "gcDays": 27,
       "signalDate": "2026-08-06",
-      "backfilled": true
-    },
-    {
-      "symbol": "GRAL",
-      "close": 70.27,
-      "ema9": 68.7615,
-      "ema21": 68.75,
-      "atrPct": 6.19,
-      "declinePct": 65.1,
-      "baseDays": 238,
-      "extPct": 2.21,
-      "belowDays": 4,
-      "atrRank252": 33.3,
-      "vexp63": 0.67,
-      "votes": 0,
-      "gcDays": null,
-      "signalDate": "2026-08-03",
       "backfilled": true
     }
   ]
