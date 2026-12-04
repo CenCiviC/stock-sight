@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-03T05:11:11.508Z",
+  "updatedAt": "2026-12-04T04:20:28.969Z",
   "keepDays": 120,
   "entries": [
+    {
+      "symbol": "DFTX",
+      "close": 33.52,
+      "ema9": 32.6684,
+      "ema21": 32.6388,
+      "atrPct": 6.03,
+      "declinePct": 43.3,
+      "baseDays": 250,
+      "extPct": 2.7,
+      "belowDays": 22,
+      "atrRank252": 54.7,
+      "vexp63": 0.61,
+      "votes": 1,
+      "gcDays": 301,
+      "signalDate": "2026-12-03"
+    },
     {
       "symbol": "BELFA",
       "close": 182.47,
