@@ -1,778 +1,828 @@
 {
-  "scannedAt": "2026-12-04T04:20:28.970Z",
-  "scanDateET": "2026-12-03",
+  "scannedAt": "2026-12-04T17:11:23.115Z",
+  "scanDateET": "2026-12-04",
   "total": 5000,
-  "count": 77,
+  "count": 82,
   "alerts": [
     {
-      "symbol": "CHSN",
-      "close": 5.49,
-      "ema9": 1.2366,
-      "ema21": 1.0053,
-      "gapPct": 23.01,
-      "changePct": 13976.92,
-      "atrPct": 13.08,
-      "avgVolume10": 111971520
+      "symbol": "IONQ",
+      "close": 35.82,
+      "ema9": 29.4569,
+      "ema21": 28.77,
+      "gapPct": 2.39,
+      "changePct": 3.41,
+      "atrPct": 8.45,
+      "avgVolume10": 28855682
     },
     {
-      "symbol": "WULF",
-      "close": 12.9,
-      "ema9": 11.9893,
-      "ema21": 11.9094,
-      "gapPct": 0.67,
-      "changePct": -1.23,
-      "atrPct": 10.46,
-      "avgVolume10": 48830730
-    },
-    {
-      "symbol": "AVGO",
-      "close": 344.08,
-      "ema9": 330.5401,
-      "ema21": 330.0933,
-      "gapPct": 0.14,
-      "changePct": 1.09,
-      "atrPct": 6.21,
-      "avgVolume10": 30628090
-    },
-    {
-      "symbol": "CSCO",
-      "close": 109.06,
-      "ema9": 100.3071,
-      "ema21": 99.8328,
-      "gapPct": 0.48,
-      "changePct": 7.51,
-      "atrPct": 4.06,
-      "avgVolume10": 24433610
-    },
-    {
-      "symbol": "OWL",
-      "close": 10.09,
-      "ema9": 9.5751,
-      "ema21": 9.5594,
-      "gapPct": 0.16,
-      "changePct": 4.67,
-      "atrPct": 4.32,
-      "avgVolume10": 17664060
-    },
-    {
-      "symbol": "CRWD",
-      "close": 271.62,
-      "ema9": 236.71,
-      "ema21": 233.7652,
+      "symbol": "RGTI",
+      "close": 12.206,
+      "ema9": 10.2067,
+      "ema21": 10.0794,
       "gapPct": 1.26,
-      "changePct": 13.53,
-      "atrPct": 6.2,
-      "avgVolume10": 17021410
-    },
-    {
-      "symbol": "RKLB",
-      "close": 60.13,
-      "ema9": 55.188,
-      "ema21": 55.0469,
-      "gapPct": 0.26,
-      "changePct": 2.68,
-      "atrPct": 8.85,
-      "avgVolume10": 15594840
-    },
-    {
-      "symbol": "CARR",
-      "close": 56.44,
-      "ema9": 54.137,
-      "ema21": 53.8543,
-      "gapPct": 0.52,
-      "changePct": 3.31,
-      "atrPct": 3.45,
-      "avgVolume10": 7402350
-    },
-    {
-      "symbol": "PTEN",
-      "close": 11,
-      "ema9": 10.6059,
-      "ema21": 10.5803,
-      "gapPct": 0.24,
-      "changePct": -1.87,
-      "atrPct": 4.63,
-      "avgVolume10": 7052480
-    },
-    {
-      "symbol": "HUT",
-      "close": 64.25,
-      "ema9": 59.1271,
-      "ema21": 58.6814,
-      "gapPct": 0.76,
-      "changePct": -5.5,
-      "atrPct": 10.3,
-      "avgVolume10": 6771690
-    },
-    {
-      "symbol": "MP",
-      "close": 41.82,
-      "ema9": 38.3721,
-      "ema21": 37.9029,
-      "gapPct": 1.24,
-      "changePct": 2.75,
-      "atrPct": 6.36,
-      "avgVolume10": 6692380
-    },
-    {
-      "symbol": "GTLB",
-      "close": 54.14,
-      "ema9": 48.8106,
-      "ema21": 48.3615,
-      "gapPct": 0.93,
-      "changePct": 0.8,
-      "atrPct": 5.36,
-      "avgVolume10": 5294800
-    },
-    {
-      "symbol": "CTSH",
-      "close": 64.7,
-      "ema9": 62.8076,
-      "ema21": 62.6512,
-      "gapPct": 0.25,
-      "changePct": 1.28,
-      "atrPct": 3.57,
-      "avgVolume10": 5292390
-    },
-    {
-      "symbol": "IAG",
-      "close": 18.01,
-      "ema9": 17.0462,
-      "ema21": 16.9486,
-      "gapPct": 0.58,
       "changePct": 1.46,
-      "atrPct": 5.75,
-      "avgVolume10": 5079280
+      "atrPct": 8.96,
+      "avgVolume10": 23374516
     },
     {
-      "symbol": "JCI",
-      "close": 147.64,
-      "ema9": 141.3516,
-      "ema21": 141.1757,
-      "gapPct": 0.12,
-      "changePct": 2.72,
-      "atrPct": 3.56,
-      "avgVolume10": 4863760
-    },
-    {
-      "symbol": "ARCC",
-      "close": 19.13,
-      "ema9": 18.9889,
-      "ema21": 18.9741,
-      "gapPct": 0.08,
-      "changePct": 0.42,
-      "atrPct": 1.62,
-      "avgVolume10": 3939440
-    },
-    {
-      "symbol": "VSTM",
-      "close": 9.25,
-      "ema9": 8.4041,
-      "ema21": 8.2919,
-      "gapPct": 1.35,
-      "changePct": -0.11,
-      "atrPct": 7.19,
-      "avgVolume10": 3156210
-    },
-    {
-      "symbol": "EPD",
-      "close": 36.9,
-      "ema9": 36.8193,
-      "ema21": 36.8102,
-      "gapPct": 0.02,
-      "changePct": -2.38,
-      "atrPct": 1.88,
-      "avgVolume10": 3103150
-    },
-    {
-      "symbol": "AR",
-      "close": 37.6,
-      "ema9": 37.5118,
-      "ema21": 37.5062,
-      "gapPct": 0.01,
-      "changePct": -2.69,
-      "atrPct": 3.29,
-      "avgVolume10": 3089910
-    },
-    {
-      "symbol": "HYMC",
-      "close": 17.86,
-      "ema9": 16.1484,
-      "ema21": 16.1295,
-      "gapPct": 0.12,
-      "changePct": 5.12,
-      "atrPct": 9.49,
-      "avgVolume10": 3081740
-    },
-    {
-      "symbol": "OKE",
-      "close": 90.63,
-      "ema9": 88.7237,
-      "ema21": 88.655,
-      "gapPct": 0.08,
-      "changePct": -0.79,
-      "atrPct": 2.39,
-      "avgVolume10": 2884170
-    },
-    {
-      "symbol": "SGI",
-      "close": 65.2,
-      "ema9": 63.0667,
-      "ema21": 62.7795,
-      "gapPct": 0.46,
-      "changePct": 3.26,
-      "atrPct": 4.63,
-      "avgVolume10": 2858110
-    },
-    {
-      "symbol": "ALGM",
-      "close": 33.57,
-      "ema9": 30.3225,
-      "ema21": 30.1896,
-      "gapPct": 0.44,
-      "changePct": 6.4,
-      "atrPct": 7.25,
-      "avgVolume10": 2783090
-    },
-    {
-      "symbol": "XYL",
-      "close": 100.12,
-      "ema9": 97.3074,
-      "ema21": 97.2063,
-      "gapPct": 0.1,
-      "changePct": 2.02,
-      "atrPct": 2.45,
-      "avgVolume10": 2672680
-    },
-    {
-      "symbol": "ABCL",
-      "close": 12.13,
-      "ema9": 11.4604,
-      "ema21": 11.4583,
-      "gapPct": 0.02,
-      "changePct": -0.74,
-      "atrPct": 6.74,
-      "avgVolume10": 2585970
-    },
-    {
-      "symbol": "WT",
-      "close": 21.15,
-      "ema9": 20.6182,
-      "ema21": 20.5814,
-      "gapPct": 0.18,
-      "changePct": -0.38,
-      "atrPct": 4.54,
-      "avgVolume10": 2337630
-    },
-    {
-      "symbol": "DFTX",
-      "close": 33.52,
-      "ema9": 32.6684,
-      "ema21": 32.6388,
-      "gapPct": 0.09,
-      "changePct": -0.5,
-      "atrPct": 6.03,
-      "avgVolume10": 2286090
-    },
-    {
-      "symbol": "OHI",
-      "close": 47.56,
-      "ema9": 46.9021,
-      "ema21": 46.8806,
-      "gapPct": 0.05,
-      "changePct": 1.73,
-      "atrPct": 2.04,
-      "avgVolume10": 1995470
-    },
-    {
-      "symbol": "MTZ",
-      "close": 192.57,
-      "ema9": 174.8079,
-      "ema21": 174.7519,
-      "gapPct": 0.03,
-      "changePct": 1.15,
-      "atrPct": 6.9,
-      "avgVolume10": 1895630
-    },
-    {
-      "symbol": "TMO",
-      "close": 694.51,
-      "ema9": 690.3978,
-      "ema21": 690.2738,
-      "gapPct": 0.02,
-      "changePct": -1.14,
-      "atrPct": 2.85,
-      "avgVolume10": 1885490
-    },
-    {
-      "symbol": "BLZE",
-      "close": 9.95,
-      "ema9": 8.1127,
-      "ema21": 8.0882,
-      "gapPct": 0.3,
-      "changePct": 16.24,
-      "atrPct": 7.8,
-      "avgVolume10": 1802510
-    },
-    {
-      "symbol": "PRGO",
-      "close": 16.11,
-      "ema9": 16.0138,
-      "ema21": 16.0138,
-      "gapPct": 0,
-      "changePct": 0.31,
-      "atrPct": 4.45,
-      "avgVolume10": 1772530
-    },
-    {
-      "symbol": "BRKR",
-      "close": 61.46,
-      "ema9": 60.3053,
-      "ema21": 60.1612,
-      "gapPct": 0.24,
-      "changePct": -0.21,
-      "atrPct": 6.13,
-      "avgVolume10": 1755520
-    },
-    {
-      "symbol": "AEVA",
-      "close": 12.27,
-      "ema9": 10.4045,
-      "ema21": 10.2964,
-      "gapPct": 1.05,
-      "changePct": 9.16,
-      "atrPct": 10.02,
-      "avgVolume10": 1752990
-    },
-    {
-      "symbol": "RCUS",
-      "close": 20.13,
-      "ema9": 18.6086,
-      "ema21": 18.416,
-      "gapPct": 1.05,
-      "changePct": 0.55,
-      "atrPct": 5.47,
-      "avgVolume10": 1740090
-    },
-    {
-      "symbol": "VNOM",
-      "close": 42.29,
-      "ema9": 41.802,
-      "ema21": 41.7991,
-      "gapPct": 0.01,
-      "changePct": -1.81,
-      "atrPct": 2.74,
-      "avgVolume10": 1736550
-    },
-    {
-      "symbol": "MGN",
-      "close": 5.11,
-      "ema9": 4.5212,
-      "ema21": 4.4468,
-      "gapPct": 1.67,
-      "changePct": 4.71,
-      "atrPct": 8.36,
-      "avgVolume10": 1711270
-    },
-    {
-      "symbol": "GLUE",
-      "close": 10.61,
-      "ema9": 9.8836,
-      "ema21": 9.8791,
-      "gapPct": 0.05,
-      "changePct": 0.95,
-      "atrPct": 6.52,
-      "avgVolume10": 1673070
-    },
-    {
-      "symbol": "HUM",
-      "close": 431.75,
-      "ema9": 416.8675,
-      "ema21": 416.1025,
-      "gapPct": 0.18,
-      "changePct": -0.11,
-      "atrPct": 4.93,
-      "avgVolume10": 1593120
-    },
-    {
-      "symbol": "ZGN",
-      "close": 13.78,
-      "ema9": 13.7042,
-      "ema21": 13.7005,
-      "gapPct": 0.03,
-      "changePct": 0.58,
-      "atrPct": 4.13,
-      "avgVolume10": 1583420
-    },
-    {
-      "symbol": "AME",
-      "close": 243.09,
-      "ema9": 237.2105,
-      "ema21": 236.8853,
-      "gapPct": 0.14,
-      "changePct": 0.39,
-      "atrPct": 2.97,
-      "avgVolume10": 1577240
-    },
-    {
-      "symbol": "FTAI",
-      "close": 184.5,
-      "ema9": 173.3091,
-      "ema21": 172.865,
-      "gapPct": 0.26,
-      "changePct": 3.73,
-      "atrPct": 6.74,
-      "avgVolume10": 1429780
-    },
-    {
-      "symbol": "CXW",
-      "close": 32.47,
-      "ema9": 31.046,
-      "ema21": 30.8934,
-      "gapPct": 0.49,
-      "changePct": 2.53,
-      "atrPct": 4.91,
-      "avgVolume10": 1409240
-    },
-    {
-      "symbol": "QURE",
-      "close": 24.28,
-      "ema9": 22.6711,
-      "ema21": 22.6611,
+      "symbol": "META",
+      "close": 633.74,
+      "ema9": 627.7043,
+      "ema21": 627.4229,
       "gapPct": 0.04,
-      "changePct": -0.57,
-      "atrPct": 7.02,
-      "avgVolume10": 1408590
+      "changePct": 0.99,
+      "atrPct": 3.72,
+      "avgVolume10": 15049853
     },
     {
-      "symbol": "MGA",
-      "close": 64.53,
-      "ema9": 62.9037,
-      "ema21": 62.7693,
-      "gapPct": 0.21,
-      "changePct": 3.71,
-      "atrPct": 3.06,
-      "avgVolume10": 1304680
-    },
-    {
-      "symbol": "FTRE",
-      "close": 21.92,
-      "ema9": 20.9753,
-      "ema21": 20.8617,
-      "gapPct": 0.54,
-      "changePct": -1.39,
-      "atrPct": 6.05,
-      "avgVolume10": 1294160
-    },
-    {
-      "symbol": "HNGE",
-      "close": 117.14,
-      "ema9": 113.0241,
-      "ema21": 112.802,
-      "gapPct": 0.2,
-      "changePct": -1.05,
-      "atrPct": 5.33,
-      "avgVolume10": 1214250
-    },
-    {
-      "symbol": "FN",
-      "close": 360.91,
-      "ema9": 334.7724,
-      "ema21": 334.1557,
-      "gapPct": 0.18,
-      "changePct": 2.67,
-      "atrPct": 8.98,
-      "avgVolume10": 1202390
-    },
-    {
-      "symbol": "LGN",
-      "close": 38.68,
-      "ema9": 36.7457,
-      "ema21": 36.5451,
-      "gapPct": 0.55,
-      "changePct": -1.25,
-      "atrPct": 8.81,
-      "avgVolume10": 1176620
-    },
-    {
-      "symbol": "ASPN",
-      "close": 5.51,
-      "ema9": 5.1609,
-      "ema21": 5.145,
-      "gapPct": 0.31,
-      "changePct": -0.54,
-      "atrPct": 8.92,
-      "avgVolume10": 1126960
-    },
-    {
-      "symbol": "TDS",
-      "close": 34.32,
-      "ema9": 32.4085,
-      "ema21": 32.4051,
-      "gapPct": 0.01,
-      "changePct": 1.42,
-      "atrPct": 4.98,
-      "avgVolume10": 1085390
-    },
-    {
-      "symbol": "SRTA",
-      "close": 5.19,
-      "ema9": 5.0659,
-      "ema21": 5.0627,
-      "gapPct": 0.06,
-      "changePct": -1.33,
-      "atrPct": 6.01,
-      "avgVolume10": 1057490
-    },
-    {
-      "symbol": "LII",
-      "close": 363.15,
-      "ema9": 349.4573,
-      "ema21": 348.5651,
-      "gapPct": 0.26,
-      "changePct": 2.51,
-      "atrPct": 3.53,
-      "avgVolume10": 1011490
-    },
-    {
-      "symbol": "LDOS",
-      "close": 140.83,
-      "ema9": 132.0501,
-      "ema21": 131.1761,
-      "gapPct": 0.67,
-      "changePct": 6.71,
-      "atrPct": 3.26,
-      "avgVolume10": 992700
-    },
-    {
-      "symbol": "RRX",
-      "close": 170.01,
-      "ema9": 166.2878,
-      "ema21": 165.9074,
+      "symbol": "WU",
+      "close": 6.6499,
+      "ema9": 6.3902,
+      "ema21": 6.3757,
       "gapPct": 0.23,
-      "changePct": 2.3,
-      "atrPct": 5.51,
-      "avgVolume10": 941410
+      "changePct": 3.58,
+      "atrPct": 4.08,
+      "avgVolume10": 8406226
     },
     {
-      "symbol": "HASI",
-      "close": 38.58,
-      "ema9": 37.9988,
-      "ema21": 37.9348,
-      "gapPct": 0.17,
-      "changePct": 0.23,
-      "atrPct": 2.7,
-      "avgVolume10": 939800
-    },
-    {
-      "symbol": "WDS",
-      "close": 22.12,
-      "ema9": 21.3094,
-      "ema21": 21.2413,
-      "gapPct": 0.32,
-      "changePct": -1.69,
-      "atrPct": 2.36,
-      "avgVolume10": 935760
-    },
-    {
-      "symbol": "AMSC",
-      "close": 26.84,
-      "ema9": 24.2518,
-      "ema21": 24.1684,
-      "gapPct": 0.34,
-      "changePct": 3.23,
-      "atrPct": 7.41,
-      "avgVolume10": 899420
-    },
-    {
-      "symbol": "AIP",
-      "close": 20.2,
-      "ema9": 18.9684,
-      "ema21": 18.9524,
-      "gapPct": 0.08,
-      "changePct": 3.38,
-      "atrPct": 8.31,
-      "avgVolume10": 853690
-    },
-    {
-      "symbol": "OGC",
-      "close": 26.73,
-      "ema9": 25.8294,
-      "ema21": 25.7876,
-      "gapPct": 0.16,
-      "changePct": 2.06,
-      "atrPct": 4.97,
-      "avgVolume10": 841900
-    },
-    {
-      "symbol": "LOAR",
-      "close": 72.3,
-      "ema9": 68.9172,
-      "ema21": 68.7214,
-      "gapPct": 0.28,
-      "changePct": 3.42,
-      "atrPct": 4.61,
-      "avgVolume10": 820980
-    },
-    {
-      "symbol": "TFPM",
-      "close": 30.96,
-      "ema9": 29.9163,
-      "ema21": 29.8199,
-      "gapPct": 0.32,
-      "changePct": 1.94,
-      "atrPct": 3.87,
-      "avgVolume10": 814260
-    },
-    {
-      "symbol": "DTM",
-      "close": 122.85,
-      "ema9": 118.8397,
-      "ema21": 118.5402,
-      "gapPct": 0.25,
-      "changePct": 0.1,
-      "atrPct": 2.72,
-      "avgVolume10": 800250
-    },
-    {
-      "symbol": "AGEN",
-      "close": 7.21,
-      "ema9": 6.6925,
-      "ema21": 6.6283,
-      "gapPct": 0.97,
-      "changePct": -1.23,
-      "atrPct": 7.41,
-      "avgVolume10": 756880
-    },
-    {
-      "symbol": "SKE",
-      "close": 31.05,
-      "ema9": 28.8752,
-      "ema21": 28.5919,
-      "gapPct": 0.99,
-      "changePct": 1.14,
-      "atrPct": 5.93,
-      "avgVolume10": 703090
-    },
-    {
-      "symbol": "AGIO",
-      "close": 32.73,
-      "ema9": 31.645,
-      "ema21": 31.5013,
-      "gapPct": 0.46,
-      "changePct": 0.71,
-      "atrPct": 4.96,
-      "avgVolume10": 701170
-    },
-    {
-      "symbol": "VECO",
-      "close": 41.37,
-      "ema9": 39.1789,
-      "ema21": 39.1775,
-      "gapPct": 0,
-      "changePct": 4.95,
-      "atrPct": 6.82,
-      "avgVolume10": 690490
-    },
-    {
-      "symbol": "BWLP",
-      "close": 23.44,
-      "ema9": 23.0105,
-      "ema21": 22.9657,
-      "gapPct": 0.19,
-      "changePct": -0.51,
-      "atrPct": 3.04,
-      "avgVolume10": 657610
-    },
-    {
-      "symbol": "SEIC",
-      "close": 107.97,
-      "ema9": 105.4865,
-      "ema21": 105.4322,
-      "gapPct": 0.05,
-      "changePct": 1.58,
-      "atrPct": 2.89,
-      "avgVolume10": 638170
-    },
-    {
-      "symbol": "MRTN",
-      "close": 12.38,
-      "ema9": 12.0209,
-      "ema21": 12.0156,
-      "gapPct": 0.04,
-      "changePct": 2.31,
-      "atrPct": 2.9,
-      "avgVolume10": 635790
-    },
-    {
-      "symbol": "AEIS",
-      "close": 236.24,
-      "ema9": 220.5139,
-      "ema21": 220.0378,
-      "gapPct": 0.22,
-      "changePct": 3.91,
-      "atrPct": 7.37,
-      "avgVolume10": 626300
-    },
-    {
-      "symbol": "URI",
-      "close": 1169,
-      "ema9": 1097.5245,
-      "ema21": 1089.4098,
-      "gapPct": 0.74,
-      "changePct": 3.86,
-      "atrPct": 4.36,
-      "avgVolume10": 623670
-    },
-    {
-      "symbol": "KN",
-      "close": 34.3,
-      "ema9": 33.1668,
-      "ema21": 33.1187,
+      "symbol": "CX",
+      "close": 10.385,
+      "ema9": 10.2065,
+      "ema21": 10.1909,
       "gapPct": 0.15,
-      "changePct": 1.81,
-      "atrPct": 5.14,
-      "avgVolume10": 586660
+      "changePct": 0.24,
+      "atrPct": 3.01,
+      "avgVolume10": 7993088
     },
     {
-      "symbol": "WBI",
-      "close": 27.96,
-      "ema9": 27.0517,
-      "ema21": 26.9671,
-      "gapPct": 0.31,
-      "changePct": -1.55,
-      "atrPct": 5.08,
-      "avgVolume10": 562740
+      "symbol": "TJX",
+      "close": 139.865,
+      "ema9": 138.9953,
+      "ema21": 138.9929,
+      "gapPct": 0,
+      "changePct": 1.7,
+      "atrPct": 2.93,
+      "avgVolume10": 7054476
     },
     {
-      "symbol": "DIOD",
-      "close": 88.57,
-      "ema9": 83.7663,
-      "ema21": 83.3968,
-      "gapPct": 0.44,
-      "changePct": 5.25,
+      "symbol": "NTLA",
+      "close": 11.1,
+      "ema9": 10.8771,
+      "ema21": 10.8615,
+      "gapPct": 0.14,
+      "changePct": -3.65,
+      "atrPct": 6.97,
+      "avgVolume10": 5730100
+    },
+    {
+      "symbol": "RBRK",
+      "close": 121.62,
+      "ema9": 112.4774,
+      "ema21": 112.2657,
+      "gapPct": 0.19,
+      "changePct": 2.43,
+      "atrPct": 7.36,
+      "avgVolume10": 5190648
+    },
+    {
+      "symbol": "VIAV",
+      "close": 31.735,
+      "ema9": 30.9228,
+      "ema21": 30.8233,
+      "gapPct": 0.32,
+      "changePct": -3.89,
+      "atrPct": 8.82,
+      "avgVolume10": 4841275
+    },
+    {
+      "symbol": "SW",
+      "close": 42.86,
+      "ema9": 41.8907,
+      "ema21": 41.8711,
+      "gapPct": 0.05,
+      "changePct": 1.68,
+      "atrPct": 3.61,
+      "avgVolume10": 4659001
+    },
+    {
+      "symbol": "IOT",
+      "close": 42.31,
+      "ema9": 40.856,
+      "ema21": 40.6978,
+      "gapPct": 0.39,
+      "changePct": 1.17,
+      "atrPct": 4.92,
+      "avgVolume10": 4615623
+    },
+    {
+      "symbol": "ACN",
+      "close": 261.97,
+      "ema9": 242.6879,
+      "ema21": 240.3999,
+      "gapPct": 0.95,
+      "changePct": 4.91,
+      "atrPct": 3.81,
+      "avgVolume10": 4375042
+    },
+    {
+      "symbol": "SRE",
+      "close": 81.86,
+      "ema9": 80.0962,
+      "ema21": 79.8824,
+      "gapPct": 0.27,
+      "changePct": 0.06,
+      "atrPct": 1.71,
+      "avgVolume10": 4300604
+    },
+    {
+      "symbol": "GFI",
+      "close": 37.2,
+      "ema9": 35.7506,
+      "ema21": 35.6109,
+      "gapPct": 0.39,
+      "changePct": 2.25,
+      "atrPct": 4.8,
+      "avgVolume10": 3663184
+    },
+    {
+      "symbol": "CMPS",
+      "close": 9.8486,
+      "ema9": 9.4341,
+      "ema21": 9.4171,
+      "gapPct": 0.18,
+      "changePct": 1.43,
+      "atrPct": 6.47,
+      "avgVolume10": 3552314
+    },
+    {
+      "symbol": "PLD",
+      "close": 128.42,
+      "ema9": 127.442,
+      "ema21": 127.4005,
+      "gapPct": 0.03,
+      "changePct": 0.38,
+      "atrPct": 1.79,
+      "avgVolume10": 3474399
+    },
+    {
+      "symbol": "REG",
+      "close": 75.58,
+      "ema9": 74.9129,
+      "ema21": 74.8652,
+      "gapPct": 0.06,
+      "changePct": 0.71,
+      "atrPct": 1.79,
+      "avgVolume10": 3433641
+    },
+    {
+      "symbol": "P",
+      "close": 115.37,
+      "ema9": 109.2303,
+      "ema21": 108.7891,
+      "gapPct": 0.41,
+      "changePct": -3.31,
       "atrPct": 8.18,
-      "avgVolume10": 557910
+      "avgVolume10": 3254393
     },
     {
-      "symbol": "AAUC",
-      "close": 21.72,
-      "ema9": 20.4207,
-      "ema21": 20.2883,
-      "gapPct": 0.65,
-      "changePct": 4.32,
-      "atrPct": 4.63,
-      "avgVolume10": 549720
+      "symbol": "RELY",
+      "close": 23.765,
+      "ema9": 22.7579,
+      "ema21": 22.6281,
+      "gapPct": 0.57,
+      "changePct": 1.95,
+      "atrPct": 4.51,
+      "avgVolume10": 3233271
     },
     {
-      "symbol": "HLNE",
-      "close": 89.05,
-      "ema9": 88.0707,
-      "ema21": 88.0353,
+      "symbol": "ADTN",
+      "close": 5.55,
+      "ema9": 5.0803,
+      "ema21": 5.0546,
+      "gapPct": 0.51,
+      "changePct": -4.8,
+      "atrPct": 7.12,
+      "avgVolume10": 2625077
+    },
+    {
+      "symbol": "AEM",
+      "close": 184.865,
+      "ema9": 173.4829,
+      "ema21": 173.2444,
+      "gapPct": 0.14,
+      "changePct": 3.4,
+      "atrPct": 4.38,
+      "avgVolume10": 2610042
+    },
+    {
+      "symbol": "OUST",
+      "close": 32.915,
+      "ema9": 31.3349,
+      "ema21": 31.2094,
+      "gapPct": 0.4,
+      "changePct": -3.5,
+      "atrPct": 9.88,
+      "avgVolume10": 2601594
+    },
+    {
+      "symbol": "RVMD",
+      "close": 187.285,
+      "ema9": 180.3827,
+      "ema21": 179.5472,
+      "gapPct": 0.47,
+      "changePct": 0.46,
+      "atrPct": 4.41,
+      "avgVolume10": 2599144
+    },
+    {
+      "symbol": "GNTX",
+      "close": 20.69,
+      "ema9": 19.9403,
+      "ema21": 19.8586,
+      "gapPct": 0.41,
+      "changePct": 1.92,
+      "atrPct": 2.46,
+      "avgVolume10": 2579900
+    },
+    {
+      "symbol": "IRT",
+      "close": 14.99,
+      "ema9": 14.8724,
+      "ema21": 14.8583,
+      "gapPct": 0.1,
+      "changePct": 0.81,
+      "atrPct": 1.97,
+      "avgVolume10": 2506439
+    },
+    {
+      "symbol": "GTX",
+      "close": 21.965,
+      "ema9": 21.4134,
+      "ema21": 21.4072,
+      "gapPct": 0.03,
+      "changePct": 0.39,
+      "atrPct": 4.09,
+      "avgVolume10": 2444614
+    },
+    {
+      "symbol": "SGHC",
+      "close": 11.685,
+      "ema9": 11.0223,
+      "ema21": 11.0043,
+      "gapPct": 0.16,
+      "changePct": 1.61,
+      "atrPct": 3.71,
+      "avgVolume10": 2290897
+    },
+    {
+      "symbol": "METC",
+      "close": 6.811,
+      "ema9": 6.6136,
+      "ema21": 6.5954,
+      "gapPct": 0.27,
+      "changePct": -8.33,
+      "atrPct": 8.94,
+      "avgVolume10": 2212333
+    },
+    {
+      "symbol": "Q",
+      "close": 116.88,
+      "ema9": 116.2418,
+      "ema21": 116.2282,
+      "gapPct": 0.01,
+      "changePct": -3.95,
+      "atrPct": 5.91,
+      "avgVolume10": 2167700
+    },
+    {
+      "symbol": "BYND",
+      "close": 8.085,
+      "ema9": 5.8699,
+      "ema21": 5.6854,
+      "gapPct": 3.25,
+      "changePct": 24.38,
+      "atrPct": 7.8,
+      "avgVolume10": 2130807
+    },
+    {
+      "symbol": "NLST",
+      "close": 5.625,
+      "ema9": 5.238,
+      "ema21": 5.228,
+      "gapPct": 0.19,
+      "changePct": 4.94,
+      "atrPct": 10.98,
+      "avgVolume10": 1919856
+    },
+    {
+      "symbol": "AROC",
+      "close": 28.46,
+      "ema9": 27.9275,
+      "ema21": 27.9054,
+      "gapPct": 0.08,
+      "changePct": -0.73,
+      "atrPct": 3.99,
+      "avgVolume10": 1790463
+    },
+    {
+      "symbol": "ST",
+      "close": 39.6,
+      "ema9": 39.0066,
+      "ema21": 38.9906,
       "gapPct": 0.04,
-      "changePct": 0.47,
-      "atrPct": 4.19,
-      "avgVolume10": 543940
+      "changePct": -1.32,
+      "atrPct": 3.82,
+      "avgVolume10": 1778480
+    },
+    {
+      "symbol": "CWEN",
+      "close": 33.05,
+      "ema9": 31.892,
+      "ema21": 31.7974,
+      "gapPct": 0.3,
+      "changePct": -0.69,
+      "atrPct": 3.78,
+      "avgVolume10": 1709278
+    },
+    {
+      "symbol": "SBLK",
+      "close": 28.13,
+      "ema9": 27.5244,
+      "ema21": 27.5217,
+      "gapPct": 0.01,
+      "changePct": 1.74,
+      "atrPct": 2.96,
+      "avgVolume10": 1633825
+    },
+    {
+      "symbol": "VRTX",
+      "close": 543.71,
+      "ema9": 536.3996,
+      "ema21": 535.8862,
+      "gapPct": 0.1,
+      "changePct": 2.06,
+      "atrPct": 3.35,
+      "avgVolume10": 1592000
+    },
+    {
+      "symbol": "DE",
+      "close": 671.91,
+      "ema9": 654.5728,
+      "ema21": 653.3527,
+      "gapPct": 0.19,
+      "changePct": 0.92,
+      "atrPct": 3.42,
+      "avgVolume10": 1571816
+    },
+    {
+      "symbol": "EYE",
+      "close": 18.7,
+      "ema9": 17.7234,
+      "ema21": 17.602,
+      "gapPct": 0.69,
+      "changePct": 1.63,
+      "atrPct": 5.56,
+      "avgVolume10": 1546922
+    },
+    {
+      "symbol": "CHA",
+      "close": 13.59,
+      "ema9": 12.4219,
+      "ema21": 12.3809,
+      "gapPct": 0.33,
+      "changePct": 4.54,
+      "atrPct": 5.99,
+      "avgVolume10": 1533664
+    },
+    {
+      "symbol": "MKSI",
+      "close": 212.675,
+      "ema9": 207.3503,
+      "ema21": 207.0689,
+      "gapPct": 0.14,
+      "changePct": -4.75,
+      "atrPct": 7.36,
+      "avgVolume10": 1434613
+    },
+    {
+      "symbol": "AXON",
+      "close": 371.645,
+      "ema9": 350.8707,
+      "ema21": 349.2316,
+      "gapPct": 0.47,
+      "changePct": 3.07,
+      "atrPct": 6.29,
+      "avgVolume10": 1411617
+    },
+    {
+      "symbol": "KURA",
+      "close": 8.44,
+      "ema9": 8.2929,
+      "ema21": 8.284,
+      "gapPct": 0.11,
+      "changePct": -1.52,
+      "atrPct": 6.61,
+      "avgVolume10": 1383220
+    },
+    {
+      "symbol": "PNW",
+      "close": 104.65,
+      "ema9": 103.8203,
+      "ema21": 103.781,
+      "gapPct": 0.04,
+      "changePct": -0.02,
+      "atrPct": 1.96,
+      "avgVolume10": 1335200
+    },
+    {
+      "symbol": "TT",
+      "close": 424.91,
+      "ema9": 418.6763,
+      "ema21": 418.197,
+      "gapPct": 0.11,
+      "changePct": -1.99,
+      "atrPct": 3.09,
+      "avgVolume10": 1321233
+    },
+    {
+      "symbol": "FR",
+      "close": 56.415,
+      "ema9": 55.4396,
+      "ema21": 55.3388,
+      "gapPct": 0.18,
+      "changePct": 0.76,
+      "atrPct": 1.88,
+      "avgVolume10": 1311297
+    },
+    {
+      "symbol": "TH",
+      "close": 12.99,
+      "ema9": 12.7757,
+      "ema21": 12.7597,
+      "gapPct": 0.13,
+      "changePct": -3.85,
+      "atrPct": 6.53,
+      "avgVolume10": 1291530
+    },
+    {
+      "symbol": "PAYC",
+      "close": 258.285,
+      "ema9": 247.4123,
+      "ema21": 246.9917,
+      "gapPct": 0.17,
+      "changePct": 3.75,
+      "atrPct": 3.54,
+      "avgVolume10": 1197883
+    },
+    {
+      "symbol": "NOMD",
+      "close": 11.97,
+      "ema9": 11.758,
+      "ema21": 11.7504,
+      "gapPct": 0.06,
+      "changePct": 2.4,
+      "atrPct": 2.61,
+      "avgVolume10": 1190154
+    },
+    {
+      "symbol": "RJF",
+      "close": 163.36,
+      "ema9": 162.5342,
+      "ema21": 162.5125,
+      "gapPct": 0.01,
+      "changePct": 0.78,
+      "atrPct": 2.44,
+      "avgVolume10": 1148431
+    },
+    {
+      "symbol": "DHC",
+      "close": 7.82,
+      "ema9": 7.4355,
+      "ema21": 7.3845,
+      "gapPct": 0.69,
+      "changePct": 2.22,
+      "atrPct": 3.19,
+      "avgVolume10": 1115557
+    },
+    {
+      "symbol": "STTK",
+      "close": 5.26,
+      "ema9": 5.0265,
+      "ema21": 5.0085,
+      "gapPct": 0.36,
+      "changePct": 0.19,
+      "atrPct": 6.28,
+      "avgVolume10": 1092068
+    },
+    {
+      "symbol": "BWXT",
+      "close": 131.67,
+      "ema9": 124.1959,
+      "ema21": 123.3497,
+      "gapPct": 0.69,
+      "changePct": -0.23,
+      "atrPct": 4.17,
+      "avgVolume10": 1091290
+    },
+    {
+      "symbol": "PSQL",
+      "close": 5.01,
+      "ema9": 4.3398,
+      "ema21": 4.3104,
+      "gapPct": 0.68,
+      "changePct": -1.76,
+      "atrPct": 9.19,
+      "avgVolume10": 1069865
+    },
+    {
+      "symbol": "J",
+      "close": 154.97,
+      "ema9": 152.0804,
+      "ema21": 152.0703,
+      "gapPct": 0.01,
+      "changePct": 0.51,
+      "atrPct": 3.09,
+      "avgVolume10": 1057300
+    },
+    {
+      "symbol": "CRS",
+      "close": 308.495,
+      "ema9": 291.4407,
+      "ema21": 291.0018,
+      "gapPct": 0.15,
+      "changePct": -4.16,
+      "atrPct": 5.36,
+      "avgVolume10": 1017383
+    },
+    {
+      "symbol": "OSS",
+      "close": 5.09,
+      "ema9": 4.9812,
+      "ema21": 4.9679,
+      "gapPct": 0.27,
+      "changePct": -8.12,
+      "atrPct": 8.74,
+      "avgVolume10": 970542
+    },
+    {
+      "symbol": "GPC",
+      "close": 127.16,
+      "ema9": 123.5649,
+      "ema21": 123.4278,
+      "gapPct": 0.11,
+      "changePct": 3.52,
+      "atrPct": 2.82,
+      "avgVolume10": 938659
+    },
+    {
+      "symbol": "CRSR",
+      "close": 12.33,
+      "ema9": 12.2734,
+      "ema21": 12.2715,
+      "gapPct": 0.02,
+      "changePct": 0.74,
+      "atrPct": 6.46,
+      "avgVolume10": 936438
+    },
+    {
+      "symbol": "FFIV",
+      "close": 386.37,
+      "ema9": 347.7373,
+      "ema21": 343.4534,
+      "gapPct": 1.25,
+      "changePct": -1.41,
+      "atrPct": 4.03,
+      "avgVolume10": 920050
+    },
+    {
+      "symbol": "FRPT",
+      "close": 67.45,
+      "ema9": 65.5614,
+      "ema21": 65.3055,
+      "gapPct": 0.39,
+      "changePct": -0.88,
+      "atrPct": 4.41,
+      "avgVolume10": 914329
+    },
+    {
+      "symbol": "MSM",
+      "close": 121.0675,
+      "ema9": 115.6247,
+      "ema21": 115.3738,
+      "gapPct": 0.22,
+      "changePct": 2.35,
+      "atrPct": 3.06,
+      "avgVolume10": 897341
+    },
+    {
+      "symbol": "RVTY",
+      "close": 157.035,
+      "ema9": 154.2424,
+      "ema21": 153.8907,
+      "gapPct": 0.23,
+      "changePct": 0.75,
+      "atrPct": 3.88,
+      "avgVolume10": 897332
+    },
+    {
+      "symbol": "DRS",
+      "close": 35.5,
+      "ema9": 34.7415,
+      "ema21": 34.6556,
+      "gapPct": 0.25,
+      "changePct": -1.55,
+      "atrPct": 3.45,
+      "avgVolume10": 837753
+    },
+    {
+      "symbol": "BBNX",
+      "close": 17.655,
+      "ema9": 16.3244,
+      "ema21": 16.2049,
+      "gapPct": 0.74,
+      "changePct": 3.55,
+      "atrPct": 8.3,
+      "avgVolume10": 819905
+    },
+    {
+      "symbol": "WGS",
+      "close": 61.3,
+      "ema9": 56.8725,
+      "ema21": 56.7038,
+      "gapPct": 0.3,
+      "changePct": -2.11,
+      "atrPct": 9.19,
+      "avgVolume10": 756728
+    },
+    {
+      "symbol": "TKR",
+      "close": 109.33,
+      "ema9": 107.2816,
+      "ema21": 107.2272,
+      "gapPct": 0.05,
+      "changePct": -0.84,
+      "atrPct": 3.34,
+      "avgVolume10": 745232
+    },
+    {
+      "symbol": "PKG",
+      "close": 249.29,
+      "ema9": 246.5469,
+      "ema21": 246.3176,
+      "gapPct": 0.09,
+      "changePct": 1.39,
+      "atrPct": 2.42,
+      "avgVolume10": 702588
+    },
+    {
+      "symbol": "BC",
+      "close": 75.09,
+      "ema9": 74.266,
+      "ema21": 74.1572,
+      "gapPct": 0.15,
+      "changePct": 2.3,
+      "atrPct": 3.11,
+      "avgVolume10": 694992
+    },
+    {
+      "symbol": "WCC",
+      "close": 323.315,
+      "ema9": 318.1308,
+      "ema21": 317.6779,
+      "gapPct": 0.14,
+      "changePct": -3.27,
+      "atrPct": 5.13,
+      "avgVolume10": 694343
+    },
+    {
+      "symbol": "CXT",
+      "close": 58.515,
+      "ema9": 55.9395,
+      "ema21": 55.6844,
+      "gapPct": 0.46,
+      "changePct": 1.2,
+      "atrPct": 4.08,
+      "avgVolume10": 646434
+    },
+    {
+      "symbol": "NGG",
+      "close": 83.435,
+      "ema9": 82.4145,
+      "ema21": 82.2938,
+      "gapPct": 0.15,
+      "changePct": 0.95,
+      "atrPct": 1.48,
+      "avgVolume10": 645117
+    },
+    {
+      "symbol": "FMX",
+      "close": 129.295,
+      "ema9": 127.8108,
+      "ema21": 127.7211,
+      "gapPct": 0.07,
+      "changePct": 1.04,
+      "atrPct": 2.28,
+      "avgVolume10": 643657
+    },
+    {
+      "symbol": "ORA",
+      "close": 92.66,
+      "ema9": 89.086,
+      "ema21": 89.0332,
+      "gapPct": 0.06,
+      "changePct": -0.72,
+      "atrPct": 3.24,
+      "avgVolume10": 632593
+    },
+    {
+      "symbol": "ATRC",
+      "close": 65.0825,
+      "ema9": 56.8751,
+      "ema21": 56.7692,
+      "gapPct": 0.19,
+      "changePct": 22.13,
+      "atrPct": 4.38,
+      "avgVolume10": 626327
+    },
+    {
+      "symbol": "MOH",
+      "close": 215.96,
+      "ema9": 208.4684,
+      "ema21": 207.814,
+      "gapPct": 0.31,
+      "changePct": 2.8,
+      "atrPct": 4.83,
+      "avgVolume10": 610502
+    },
+    {
+      "symbol": "THC",
+      "close": 281.55,
+      "ema9": 276.7153,
+      "ema21": 276.7139,
+      "gapPct": 0,
+      "changePct": 2.77,
+      "atrPct": 3.28,
+      "avgVolume10": 602395
+    },
+    {
+      "symbol": "NTCT",
+      "close": 37.12,
+      "ema9": 34.5126,
+      "ema21": 34.3028,
+      "gapPct": 0.61,
+      "changePct": 1.2,
+      "atrPct": 3.91,
+      "avgVolume10": 560861
+    },
+    {
+      "symbol": "IESC",
+      "close": 195.05,
+      "ema9": 190.3705,
+      "ema21": 189.8045,
+      "gapPct": 0.3,
+      "changePct": -4.03,
+      "atrPct": 6.74,
+      "avgVolume10": 556770
+    },
+    {
+      "symbol": "NSIT",
+      "close": 173.515,
+      "ema9": 161.8883,
+      "ema21": 161.8391,
+      "gapPct": 0.03,
+      "changePct": 5.05,
+      "atrPct": 5.7,
+      "avgVolume10": 545916
+    },
+    {
+      "symbol": "HMC",
+      "close": 34.56,
+      "ema9": 33.923,
+      "ema21": 33.8856,
+      "gapPct": 0.11,
+      "changePct": 2.37,
+      "atrPct": 2.3,
+      "avgVolume10": 535105
+    },
+    {
+      "symbol": "FIX",
+      "close": 1185,
+      "ema9": 1180.5746,
+      "ema21": 1180.5279,
+      "gapPct": 0,
+      "changePct": -5.25,
+      "atrPct": 6.16,
+      "avgVolume10": 512824
+    },
+    {
+      "symbol": "BLLN",
+      "close": 105.19,
+      "ema9": 102.699,
+      "ema21": 102.5805,
+      "gapPct": 0.12,
+      "changePct": -1.16,
+      "atrPct": 6.21,
+      "avgVolume10": 510541
     }
   ]
 }
