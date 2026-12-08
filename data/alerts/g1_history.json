@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:11:23.114Z",
+  "updatedAt": "2026-12-08T14:23:59.425Z",
   "keepDays": 120,
   "entries": [
     {
@@ -709,23 +709,6 @@
       "votes": 2,
       "gcDays": null,
       "signalDate": "2026-08-10",
-      "backfilled": true
-    },
-    {
-      "symbol": "TENB",
-      "close": 36.17,
-      "ema9": 34.7688,
-      "ema21": 34.645,
-      "atrPct": 7.14,
-      "declinePct": 37,
-      "baseDays": 81,
-      "extPct": 4.4,
-      "belowDays": 9,
-      "atrRank252": 94.4,
-      "vexp63": 1.96,
-      "votes": 2,
-      "gcDays": 27,
-      "signalDate": "2026-08-06",
       "backfilled": true
     }
   ]
