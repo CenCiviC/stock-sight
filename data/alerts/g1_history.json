@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-08T16:53:16.289Z",
+  "updatedAt": "2026-12-09T16:41:58.916Z",
   "keepDays": 120,
   "entries": [
+    {
+      "symbol": "HUT",
+      "close": 60.82,
+      "ema9": 58.8518,
+      "ema21": 58.6367,
+      "atrPct": 10.42,
+      "declinePct": 70,
+      "baseDays": 246,
+      "extPct": 3.72,
+      "belowDays": 1,
+      "atrRank252": 69.4,
+      "vexp63": 0.94,
+      "votes": 1,
+      "gcDays": null,
+      "signalDate": "2026-12-09"
+    },
     {
       "symbol": "VIAV",
       "close": 31.735,
@@ -692,23 +708,6 @@
       "votes": 2,
       "gcDays": 248,
       "signalDate": "2026-08-12",
-      "backfilled": true
-    },
-    {
-      "symbol": "ASTS",
-      "close": 68.76,
-      "ema9": 66.2012,
-      "ema21": 66.1117,
-      "atrPct": 8.51,
-      "declinePct": 60.6,
-      "baseDays": 230,
-      "extPct": 4.01,
-      "belowDays": 39,
-      "atrRank252": 29.8,
-      "vexp63": 1.21,
-      "votes": 2,
-      "gcDays": null,
-      "signalDate": "2026-08-10",
       "backfilled": true
     }
   ]
