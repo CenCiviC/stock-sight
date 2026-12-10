@@ -1,23 +1,7 @@
 {
-  "scannedAt": "2026-12-09T16:41:58.914Z",
-  "scanDateET": "2026-12-09",
+  "scannedAt": "2026-12-10T18:13:37.497Z",
+  "scanDateET": "2026-12-10",
   "total": 5000,
-  "count": 1,
-  "alerts": [
-    {
-      "symbol": "HUT",
-      "close": 60.82,
-      "ema9": 58.8518,
-      "ema21": 58.6367,
-      "atrPct": 10.42,
-      "declinePct": 70,
-      "baseDays": 246,
-      "extPct": 3.72,
-      "belowDays": 1,
-      "atrRank252": 69.4,
-      "vexp63": 0.94,
-      "votes": 1,
-      "gcDays": null
-    }
-  ]
+  "count": 0,
+  "alerts": []
 }
