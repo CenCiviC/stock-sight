@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-11T19:37:55.520Z",
+  "updatedAt": "2026-12-15T23:08:18.799Z",
   "keepDays": 120,
   "entries": [
+    {
+      "symbol": "SANM",
+      "close": 160.66,
+      "ema9": 156.9677,
+      "ema21": 156.7039,
+      "atrPct": 6.55,
+      "declinePct": 56.2,
+      "baseDays": 190,
+      "extPct": 2.52,
+      "belowDays": 43,
+      "atrRank252": 56.3,
+      "vexp63": 1.09,
+      "votes": 1,
+      "gcDays": null,
+      "signalDate": "2026-12-15"
+    },
     {
       "symbol": "HUT",
       "close": 60.82,
@@ -640,40 +656,6 @@
       "votes": 1,
       "gcDays": null,
       "signalDate": "2026-08-17",
-      "backfilled": true
-    },
-    {
-      "symbol": "BE",
-      "close": 229.94,
-      "ema9": 224.1069,
-      "ema21": 223.5861,
-      "atrPct": 11.12,
-      "declinePct": 55.2,
-      "baseDays": 247,
-      "extPct": 2.84,
-      "belowDays": 28,
-      "atrRank252": 73.8,
-      "vexp63": 1.77,
-      "votes": 3,
-      "gcDays": 275,
-      "signalDate": "2026-08-14",
-      "backfilled": true
-    },
-    {
-      "symbol": "ECG",
-      "close": 141.04,
-      "ema9": 136.5059,
-      "ema21": 135.9465,
-      "atrPct": 6.41,
-      "declinePct": 37.2,
-      "baseDays": 251,
-      "extPct": 3.75,
-      "belowDays": 0,
-      "atrRank252": 81.3,
-      "vexp63": 1.1,
-      "votes": 1,
-      "gcDays": 250,
-      "signalDate": "2026-08-14",
       "backfilled": true
     }
   ]

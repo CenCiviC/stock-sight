@@ -1,7 +1,23 @@
 {
-  "scannedAt": "2026-12-11T19:37:55.519Z",
-  "scanDateET": "2026-12-11",
+  "scannedAt": "2026-12-15T23:08:18.798Z",
+  "scanDateET": "2026-12-15",
   "total": 5000,
-  "count": 0,
-  "alerts": []
+  "count": 1,
+  "alerts": [
+    {
+      "symbol": "SANM",
+      "close": 160.66,
+      "ema9": 156.9677,
+      "ema21": 156.7039,
+      "atrPct": 6.55,
+      "declinePct": 56.2,
+      "baseDays": 190,
+      "extPct": 2.52,
+      "belowDays": 43,
+      "atrRank252": 56.3,
+      "vexp63": 1.09,
+      "votes": 1,
+      "gcDays": null
+    }
+  ]
 }
