@@ -1,251 +1,287 @@
 {
-  "scannedAt": "2026-12-15T23:08:18.799Z",
-  "scanDateET": "2026-12-15",
+  "scannedAt": "2026-12-16T16:09:22.828Z",
+  "scanDateET": "2026-12-16",
   "total": 5000,
-  "count": 27,
+  "count": 31,
   "alerts": [
     {
-      "symbol": "MDT",
-      "close": 94.28,
-      "ema9": 93.3729,
-      "sma50": 96.0252,
-      "sma200": 87.8536,
-      "ratio": 0.9724,
+      "symbol": "BRKR",
+      "close": 56.38,
+      "ema9": 56.2713,
+      "sma50": 58.7996,
+      "sma200": 52.8131,
+      "ratio": 0.957,
+      "daysOutside": 5
+    },
+    {
+      "symbol": "SVV",
+      "close": 9.61,
+      "ema9": 9.5732,
+      "sma50": 9.6184,
+      "sma200": 9.2991,
+      "ratio": 0.9953,
+      "daysOutside": 5
+    },
+    {
+      "symbol": "RVTY",
+      "close": 152.405,
+      "ema9": 150.5033,
+      "sma50": 154.4665,
+      "sma200": 119.7178,
+      "ratio": 0.9743,
       "daysOutside": 6
+    },
+    {
+      "symbol": "MDT",
+      "close": 94.1399,
+      "ema9": 93.5263,
+      "sma50": 96.1662,
+      "sma200": 87.8408,
+      "ratio": 0.9725,
+      "daysOutside": 7
     },
     {
       "symbol": "SYNA",
-      "close": 116.57,
-      "ema9": 116.1551,
-      "sma50": 117.2912,
-      "sma200": 107.6008,
-      "ratio": 0.9903,
-      "daysOutside": 6
+      "close": 116.67,
+      "ema9": 116.258,
+      "sma50": 117.2368,
+      "sma200": 107.7989,
+      "ratio": 0.9917,
+      "daysOutside": 7
     },
     {
       "symbol": "UHS",
-      "close": 180.99,
-      "ema9": 178.9926,
-      "sma50": 183.5666,
-      "sma200": 172.4583,
-      "ratio": 0.9751,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "PSO",
-      "close": 16.76,
-      "ema9": 16.718,
-      "sma50": 17.2238,
-      "sma200": 15.7386,
-      "ratio": 0.9706,
+      "close": 183.03,
+      "ema9": 179.8,
+      "sma50": 183.6856,
+      "sma200": 172.3492,
+      "ratio": 0.9788,
       "daysOutside": 10
     },
     {
+      "symbol": "WST",
+      "close": 374.32,
+      "ema9": 368.8546,
+      "sma50": 387.1592,
+      "sma200": 336.1445,
+      "ratio": 0.9527,
+      "daysOutside": 12
+    },
+    {
+      "symbol": "ASH",
+      "close": 71.8,
+      "ema9": 71.7946,
+      "sma50": 72.893,
+      "sma200": 65.4852,
+      "ratio": 0.9849,
+      "daysOutside": 12
+    },
+    {
       "symbol": "TEVA",
-      "close": 38.94,
-      "ema9": 38.7314,
-      "sma50": 40.5946,
-      "sma200": 35.663,
-      "ratio": 0.9541,
-      "daysOutside": 13
-    },
-    {
-      "symbol": "SLDE",
-      "close": 25.55,
-      "ema9": 24.912,
-      "sma50": 25.9919,
-      "sma200": 21.4772,
-      "ratio": 0.9585,
-      "daysOutside": 13
-    },
-    {
-      "symbol": "FNKO",
-      "close": 6.88,
-      "ema9": 6.4507,
-      "sma50": 6.4737,
-      "sma200": 5.4607,
-      "ratio": 0.9964,
-      "daysOutside": 13
-    },
-    {
-      "symbol": "EQIX",
-      "close": 1020.18,
-      "ema9": 999.2296,
-      "sma50": 1009.3826,
-      "sma200": 1033.4873,
-      "ratio": 0.9899,
+      "close": 39.26,
+      "ema9": 38.8371,
+      "sma50": 40.5972,
+      "sma200": 35.6979,
+      "ratio": 0.9566,
       "daysOutside": 14
     },
     {
+      "symbol": "SLDE",
+      "close": 25.74,
+      "ema9": 25.0776,
+      "sma50": 26.0289,
+      "sma200": 21.5092,
+      "ratio": 0.9635,
+      "daysOutside": 14
+    },
+    {
+      "symbol": "FNKO",
+      "close": 6.71,
+      "ema9": 6.5026,
+      "sma50": 6.4857,
+      "sma200": 5.4714,
+      "ratio": 1.0026,
+      "daysOutside": 14
+    },
+    {
+      "symbol": "MNST",
+      "close": 43.965,
+      "ema9": 43.5341,
+      "sma50": 44.8533,
+      "sma200": 43.6601,
+      "ratio": 0.9706,
+      "daysOutside": 16
+    },
+    {
+      "symbol": "MRVI",
+      "close": 6.97,
+      "ema9": 6.9454,
+      "sma50": 7.3093,
+      "sma200": 5.8592,
+      "ratio": 0.9502,
+      "daysOutside": 17
+    },
+    {
       "symbol": "SNPS",
-      "close": 447.22,
-      "ema9": 437.5791,
-      "sma50": 451.2494,
-      "sma200": 440.5284,
-      "ratio": 0.9697,
-      "daysOutside": 17
-    },
-    {
-      "symbol": "NP",
-      "close": 27.74,
-      "ema9": 27.4798,
-      "sma50": 28.3166,
-      "sma200": 28.2598,
-      "ratio": 0.9704,
-      "daysOutside": 17
-    },
-    {
-      "symbol": "LTC",
-      "close": 43,
-      "ema9": 42.9851,
-      "sma50": 43.2524,
-      "sma200": 40.3504,
-      "ratio": 0.9938,
+      "close": 448.16,
+      "ema9": 439.6952,
+      "sma50": 450.1092,
+      "sma200": 440.6476,
+      "ratio": 0.9769,
       "daysOutside": 18
     },
     {
-      "symbol": "SMHI",
-      "close": 9.25,
-      "ema9": 8.5089,
-      "sma50": 8.4868,
-      "sma200": 8.1849,
-      "ratio": 1.0026,
+      "symbol": "SWKS",
+      "close": 78.5261,
+      "ema9": 78.1349,
+      "sma50": 81.6593,
+      "sma200": 71.2054,
+      "ratio": 0.9568,
+      "daysOutside": 18
+    },
+    {
+      "symbol": "NP",
+      "close": 27.68,
+      "ema9": 27.5198,
+      "sma50": 28.3264,
+      "sma200": 28.292,
+      "ratio": 0.9715,
+      "daysOutside": 18
+    },
+    {
+      "symbol": "IQV",
+      "close": 260.125,
+      "ema9": 258.3324,
+      "sma50": 263.3955,
+      "sma200": 219.3675,
+      "ratio": 0.9808,
       "daysOutside": 20
     },
     {
-      "symbol": "BZ",
-      "close": 15.01,
-      "ema9": 14.8654,
-      "sma50": 15.3185,
-      "sma200": 14.7845,
-      "ratio": 0.9704,
+      "symbol": "FTRE",
+      "close": 20.47,
+      "ema9": 20.3335,
+      "sma50": 21.26,
+      "sma200": 16.7914,
+      "ratio": 0.9564,
       "daysOutside": 21
+    },
+    {
+      "symbol": "BZ",
+      "close": 14.88,
+      "ema9": 14.8683,
+      "sma50": 15.3139,
+      "sma200": 14.7793,
+      "ratio": 0.9709,
+      "daysOutside": 22
     },
     {
       "symbol": "MMSI",
-      "close": 88.71,
-      "ema9": 87.6173,
-      "sma50": 87.7744,
-      "sma200": 77.8,
-      "ratio": 0.9982,
-      "daysOutside": 21
-    },
-    {
-      "symbol": "GMED",
-      "close": 77.89,
-      "ema9": 75.9976,
-      "sma50": 75.7588,
-      "sma200": 80.8825,
-      "ratio": 1.0032,
+      "close": 88.315,
+      "ema9": 87.7568,
+      "sma50": 87.8415,
+      "sma200": 77.8674,
+      "ratio": 0.999,
       "daysOutside": 22
     },
     {
       "symbol": "AVAH",
-      "close": 12.49,
-      "ema9": 12.3741,
-      "sma50": 12.4568,
-      "sma200": 9.8901,
-      "ratio": 0.9934,
-      "daysOutside": 22
-    },
-    {
-      "symbol": "SHOP",
-      "close": 168.52,
-      "ema9": 155.1369,
-      "sma50": 154.653,
-      "sma200": 132.7137,
-      "ratio": 1.0031,
-      "daysOutside": 24
+      "close": 12.48,
+      "ema9": 12.3953,
+      "sma50": 12.462,
+      "sma200": 9.9161,
+      "ratio": 0.9946,
+      "daysOutside": 23
     },
     {
       "symbol": "PAYS",
-      "close": 13.05,
-      "ema9": 12.9708,
-      "sma50": 13.0888,
-      "sma200": 9.5943,
-      "ratio": 0.991,
-      "daysOutside": 24
-    },
-    {
-      "symbol": "LIFE",
-      "close": 41.35,
-      "ema9": 37.6756,
-      "sma50": 37.158,
-      "sma200": 26.1625,
-      "ratio": 1.0139,
+      "close": 13.455,
+      "ema9": 13.0677,
+      "sma50": 13.0707,
+      "sma200": 9.6433,
+      "ratio": 0.9998,
       "daysOutside": 25
     },
     {
-      "symbol": "VREX",
-      "close": 18.35,
-      "ema9": 18.2335,
-      "sma50": 18.2792,
-      "sma200": 14.2831,
-      "ratio": 0.9975,
-      "daysOutside": 27
+      "symbol": "RGEN",
+      "close": 171.67,
+      "ema9": 171.6383,
+      "sma50": 173.3812,
+      "sma200": 148.8511,
+      "ratio": 0.9899,
+      "daysOutside": 28
     },
     {
-      "symbol": "META",
-      "close": 657.72,
-      "ema9": 653.5287,
-      "sma50": 651.4384,
-      "sma200": 627.5096,
-      "ratio": 1.0032,
-      "daysOutside": 33
+      "symbol": "VREX",
+      "close": 18.36,
+      "ema9": 18.2588,
+      "sma50": 18.2768,
+      "sma200": 14.3105,
+      "ratio": 0.999,
+      "daysOutside": 28
+    },
+    {
+      "symbol": "PLTR",
+      "close": 180,
+      "ema9": 178.8348,
+      "sma50": 180.3748,
+      "sma200": 157.3753,
+      "ratio": 0.9915,
+      "daysOutside": 29
+    },
+    {
+      "symbol": "NTCT",
+      "close": 35.78,
+      "ema9": 35.1584,
+      "sma50": 35.916,
+      "sma200": 37.2611,
+      "ratio": 0.9789,
+      "daysOutside": 30
+    },
+    {
+      "symbol": "KN",
+      "close": 32.485,
+      "ema9": 32.4766,
+      "sma50": 33.4867,
+      "sma200": 34.078,
+      "ratio": 0.9698,
+      "daysOutside": 42
     },
     {
       "symbol": "TRLV",
-      "close": 10.71,
-      "ema9": 9.7252,
-      "sma50": 10.1982,
-      "sma200": 9.2706,
-      "ratio": 0.9536,
-      "daysOutside": 45
-    },
-    {
-      "symbol": "VOD",
-      "close": 15.38,
-      "ema9": 14.6226,
-      "sma50": 15.1468,
-      "sma200": 15.351,
-      "ratio": 0.9654,
+      "close": 10.41,
+      "ema9": 9.8621,
+      "sma50": 10.1934,
+      "sma200": 9.2919,
+      "ratio": 0.9675,
       "daysOutside": 46
     },
     {
-      "symbol": "HRMY",
-      "close": 35.48,
-      "ema9": 34.9883,
-      "sma50": 35.9255,
-      "sma200": 34.6505,
-      "ratio": 0.9739,
+      "symbol": "VOD",
+      "close": 15.24,
+      "ema9": 14.7461,
+      "sma50": 15.121,
+      "sma200": 15.3528,
+      "ratio": 0.9752,
       "daysOutside": 47
     },
     {
-      "symbol": "IMMR",
-      "close": 7.72,
-      "ema9": 7.0455,
-      "sma50": 6.9962,
-      "sma200": 6.7724,
-      "ratio": 1.007,
-      "daysOutside": 57
+      "symbol": "HRMY",
+      "close": 35.86,
+      "ema9": 35.1626,
+      "sma50": 35.8555,
+      "sma200": 34.6884,
+      "ratio": 0.9807,
+      "daysOutside": 48
     },
     {
       "symbol": "DFTX",
-      "close": 33.04,
-      "ema9": 32.2965,
-      "sma50": 33.4454,
-      "sma200": 31.9701,
-      "ratio": 0.9656,
-      "daysOutside": 74
-    },
-    {
-      "symbol": "AVGO",
-      "close": 349.95,
-      "ema9": 335.0223,
-      "sma50": 334.2086,
-      "sma200": 367.36,
-      "ratio": 1.0024,
-      "daysOutside": 81
+      "close": 34,
+      "ema9": 32.6372,
+      "sma50": 33.413,
+      "sma200": 32.0517,
+      "ratio": 0.9768,
+      "daysOutside": 75
     }
   ]
 }
