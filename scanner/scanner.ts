@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * US Stock Scanner — three signals, one pass over NASDAQ 5000 symbols.
+ * US Stock Scanner — three signals, one pass over the top 5000 US stocks.
  *
  * Bars are fetched once per symbol and fed to all detectors:
  *
@@ -54,6 +54,20 @@ const STALE_RETRY_ROUNDS = 3;          // 밀린 종목 재요청 횟수
 const STALE_RETRY_WAIT_MS = 90_000;    // 재요청 전 대기
 const STALE_MAX_RATIO = 0.03;          // 이보다 많이 밀리면 결과를 쓰지 않고 실패
 
+// --- 종목 목록 (Yahoo 스크리너, 시총 내림차순) ---
+const UNIVERSE_SIZE = 5000;
+const UNIVERSE_MIN = 4000;             // 이보다 적게 오면 부분 응답으로 보고 실패 처리
+const UNIVERSE_PAGE = 250;             // Yahoo 스크리너 요청당 최대 개수
+const UNIVERSE_ATTEMPTS = 4;           // 인증값(crumb) 발급부터 다시 시도하는 횟수
+const UNIVERSE_TIMEOUT_MS = 20_000;
+const UNIVERSE_REFRESH_DAYS = 7;       // 예비 목록 갱신 주기 (매일 쓰면 커밋만 커진다)
+// NASDAQ 3개 시장, NYSE, NYSE American, Cboe BZX, NYSE Texas
+const UNIVERSE_EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE", "BTS", "TEX"];
+
+// --- 장중 봉 방어 ---
+// 정규장 종료 후 이만큼 지나야 그날 봉을 종가로 인정한다.
+const SESSION_CLOSE_BUFFER_SEC = 15 * 60;
+
 const EMA_FAST = 9;            // EMA 9/21 전략의 단기선
 const EMA_SLOW = 21;           // EMA 9/21 전략의 장기선
 
@@ -92,6 +106,8 @@ const BROWSER_UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) " +
   "AppleWebKit/537.36 (KHTML, like Gecko) " +
   "Chrome/131.0.0.0 Safari/537.36";
+// crumb 발급은 브라우저 UA로 부르면 429가 나고 이 값으로는 통과한다.
+const YAHOO_SCREENER_UA = "Mozilla/5.0";
 
 // ──────────────────────────────────────────────
 // Types
@@ -269,46 +285,121 @@ async function fetchWithRetry(
 }
 
 // ──────────────────────────────────────────────
-// NASDAQ Symbols
+// Universe (symbols by market cap, descending)
 // ──────────────────────────────────────────────
 
-async function fetchNasdaqSymbols(): Promise<string[]> {
-  const url =
-    "https://api.nasdaq.com/api/screener/stocks" +
-    "?tableonly=true&limit=5000&sortcolumn=marketcap&sortorder=desc";
+const UNIVERSE_PATH = resolve(process.cwd(), "..", "data", "universe.json");
 
-  const resp = await fetchWithRetry(url, {
-    headers: {
-      Accept: "application/json, text/plain, */*",
-      "User-Agent": BROWSER_UA,
-    },
+interface UniverseFile {
+  updatedAt: string;
+  symbols: string[];
+}
+
+/** Yahoo 스크리너로 미국 상장 주식을 시총 내림차순으로 받는다. */
+async function fetchYahooUniverse(): Promise<string[]> {
+  const get = async (url: string, init: RequestInit = {}): Promise<Response> =>
+    fetch(url, { ...init, signal: AbortSignal.timeout(UNIVERSE_TIMEOUT_MS) });
+
+  // 스크리너는 쿠키 + crumb 인증이 필요하다. fc.yahoo.com은 404를 주지만 쿠키는 심는다.
+  const seed = await get("https://fc.yahoo.com/", {
+    headers: { "User-Agent": YAHOO_SCREENER_UA },
+    redirect: "manual",
   });
-
-  if (!resp.ok) {
-    throw new Error(`NASDAQ API HTTP ${resp.status}`);
+  const headers = {
+    "User-Agent": YAHOO_SCREENER_UA,
+    "Content-Type": "application/json",
+    Cookie: seed.headers.getSetCookie().map((c) => c.split(";")[0]).join("; "),
+  };
+  const crumbResp = await get("https://query2.finance.yahoo.com/v1/test/getcrumb", { headers });
+  const crumb = await crumbResp.text();
+  if (!crumbResp.ok || !crumb || crumb.length > 50) {
+    throw new Error(`Yahoo crumb HTTP ${crumbResp.status}`);
   }
 
-  const json = (await resp.json()) as { data?: { table?: { rows?: Array<{ symbol?: string }> } } };
-  const rows: Array<{ symbol?: string }> = json?.data?.table?.rows ?? [];
-
-  const seen = new Set<string>();
-  const symbols: string[] = [];
-
-  for (const row of rows) {
-    // Normalize: "." → "-" (Yahoo Finance convention for BRK.B etc.)
-    const sym = (row.symbol ?? "")
-      .replace(/\./g, "-")
-      .replace(/\//g, "-")
-      .trim()
-      .toUpperCase();
-
-    // Skip empty, index symbols (^), or already seen
-    if (!sym || sym.startsWith("^") || seen.has(sym)) continue;
-    seen.add(sym);
-    symbols.push(sym);
+  const symbols = new Set<string>();
+  for (let offset = 0; symbols.size < UNIVERSE_SIZE; offset += UNIVERSE_PAGE) {
+    const resp = await get(
+      `https://query2.finance.yahoo.com/v1/finance/screener?crumb=${encodeURIComponent(crumb)}`,
+      {
+        method: "POST",
+        headers,
+        body: JSON.stringify({
+          size: UNIVERSE_PAGE,
+          offset,
+          sortField: "intradaymarketcap",
+          sortType: "DESC",
+          quoteType: "EQUITY",
+          userId: "",
+          userIdType: "guid",
+          query: {
+            operator: "AND",
+            operands: [
+              { operator: "EQ", operands: ["region", "us"] },
+              {
+                operator: "OR",
+                operands: UNIVERSE_EXCHANGES.map((e) => ({
+                  operator: "EQ",
+                  operands: ["exchange", e],
+                })),
+              },
+            ],
+          },
+        }),
+      },
+    );
+    if (!resp.ok) throw new Error(`Yahoo screener HTTP ${resp.status} at offset ${offset}`);
+    const json = (await resp.json()) as {
+      finance?: { result?: Array<{ quotes?: Array<{ symbol?: string }> }> };
+    };
+    const quotes = json.finance?.result?.[0]?.quotes ?? [];
+    if (quotes.length === 0) break;
+    for (const { symbol } of quotes) {
+      // 우선주(JPM-PC 등)는 모회사 시총으로 잡혀 상위 2000 자리를 차지한다 —
+      // G1을 검증한 유니버스는 보통주뿐이다.
+      if (symbol && !/-P[A-Z]?$/.test(symbol)) symbols.add(symbol);
+    }
   }
 
-  return symbols;
+  if (symbols.size < UNIVERSE_MIN) {
+    throw new Error(`Yahoo screener returned only ${symbols.size} symbols`);
+  }
+  return [...symbols].slice(0, UNIVERSE_SIZE);
+}
+
+function readSavedUniverse(): UniverseFile | null {
+  if (!existsSync(UNIVERSE_PATH)) return null;
+  try {
+    const u = JSON.parse(readFileSync(UNIVERSE_PATH, "utf8")) as UniverseFile;
+    return Array.isArray(u.symbols) && u.symbols.length >= UNIVERSE_MIN ? u : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * 스캔할 종목 목록. Yahoo가 끝까지 실패하면 저장해 둔 목록을 쓴다 — 며칠 묵은
+ * 시총 순위로 도는 편이 그날 신호를 통째로 놓치는 것보다 낫다.
+ */
+async function loadUniverse(): Promise<string[]> {
+  const saved = readSavedUniverse();
+  for (let attempt = 1; attempt <= UNIVERSE_ATTEMPTS; attempt++) {
+    try {
+      const symbols = await fetchYahooUniverse();
+      const ageMs = saved ? Date.now() - Date.parse(saved.updatedAt) : Infinity;
+      if (!(ageMs < UNIVERSE_REFRESH_DAYS * 86_400_000)) {
+        const file: UniverseFile = { updatedAt: new Date().toISOString(), symbols };
+        writeFileSync(UNIVERSE_PATH, JSON.stringify(file, null, 1) + "\n", "utf8");
+        console.log(`Refreshed ${UNIVERSE_PATH}`);
+      }
+      return symbols;
+    } catch (e) {
+      console.warn(`Yahoo universe attempt ${attempt}/${UNIVERSE_ATTEMPTS} failed: ${e}`);
+      if (attempt < UNIVERSE_ATTEMPTS) await sleep(5000 * 2 ** (attempt - 1)); // 5s, 10s, 20s
+    }
+  }
+  if (!saved) throw new Error("Yahoo universe unavailable and no saved list");
+  console.warn(`Falling back to saved universe from ${saved.updatedAt}`);
+  return saved.symbols;
 }
 
 // ──────────────────────────────────────────────
@@ -330,7 +421,15 @@ interface FetchedBars {
   marketDate: string | null;
   /** 원본 마지막 봉의 close가 null이었는지 */
   tailNullClose: boolean;
+  /** meta.currentTradingPeriod.regular — 오늘(또는 다음) 정규장 시작/종료 (unix seconds) */
+  regular: { start: number; end: number } | null;
 }
+
+/**
+ * 이 시각(unix seconds) 이후의 봉은 버린다. main이 시작할 때 SPY로 한 번 정하고
+ * 스캔 내내 고정한다 — 도는 중에 장이 열려도 종목마다 기준일이 갈리지 않는다.
+ */
+let barCutoff = Infinity;
 
 /**
  * Fetch close prices and volume from Yahoo Finance v8 chart API.
@@ -359,7 +458,10 @@ async function fetchBars(symbol: string): Promise<FetchedBars | null> {
   type YahooChartJson = {
     chart?: {
       result?: Array<{
-        meta?: { regularMarketTime?: number };
+        meta?: {
+          regularMarketTime?: number;
+          currentTradingPeriod?: { regular?: { start: number; end: number } };
+        };
         timestamp?: number[];
         indicators?: {
           quote?: Array<{
@@ -384,8 +486,11 @@ async function fetchBars(symbol: string): Promise<FetchedBars | null> {
   const rawLows: (number | null)[] = q?.low ?? [];
 
   const bars: DailyBar[] = [];
+  let tailNullClose = false;
   for (let i = 0; i < rawCloses.length; i++) {
+    if ((rawTimes[i] ?? 0) >= barCutoff) continue; // 아직 안 끝난 세션의 봉
     const c = rawCloses[i];
+    tailNullClose = c == null;
     const v = rawVolumes[i];
     if (c == null || !Number.isFinite(c)) continue;
     // Yahoo occasionally omits high/low on a bar that has a close. Falling back
@@ -407,19 +512,38 @@ async function fetchBars(symbol: string): Promise<FetchedBars | null> {
   return {
     bars,
     marketDate: rmt ? etDate(new Date(rmt * 1000)) : null,
-    tailNullClose: rawCloses.length > 0 && rawCloses.at(-1) == null,
+    tailNullClose,
+    regular: result.meta?.currentTradingPeriod?.regular ?? null,
   };
 }
 
 /**
- * 이번 스캔이 다뤄야 할 세션(거래일) 날짜 — SPY의 시세 시각과 마지막 봉 중 늦은 쪽.
- * 휴장일이면 직전 거래일이 나오고, Yahoo가 SPY까지 밀려 있으면 역시 이전 날짜가
- * 나온다 (그 경우 main이 "이미 스캔함"으로 보고 다음 스케줄에 맡긴다).
+ * 이번 스캔이 다뤄야 할 세션(거래일) 날짜를 정하고 barCutoff를 고정한다.
+ *
+ * GitHub cron이 몇 시간 밀려 장중에 돌면 Yahoo는 진행 중인 봉을 현재가로 채워
+ * 준다. 그걸 종가로 쓰면 가짜 신호가 나오므로, 정규장이 끝나지 않았으면 오늘
+ * 봉을 버리고 직전 세션을 스캔한다. 종료 시각은 Yahoo 값을 써서 조기 폐장일도 맞다.
+ *
+ * 장이 끝난 뒤에는 SPY의 시세 시각과 마지막 봉 중 늦은 쪽이다. 휴장일이면 직전
+ * 거래일이 나온다 (main이 "이미 스캔함"으로 보고 건너뛴다).
  */
 async function fetchSessionDate(): Promise<string> {
   const spy = await fetchBars("SPY");
   if (!spy) throw new Error("SPY bars unavailable — cannot determine session date");
-  const barDate = etDate(new Date(spy.bars.at(-1)!.time * 1000));
+  if (!spy.regular) throw new Error("SPY trading period unavailable — cannot rule out a live bar");
+
+  const { start, end } = spy.regular;
+  const closed = Date.now() / 1000 >= end + SESSION_CLOSE_BUFFER_SEC;
+  // 일봉 시각은 개장 시각(start)이고 장중 봉은 그 이후다. 6시간 여유로 그날 봉만 가른다.
+  barCutoff = closed ? start + 12 * 3600 : start - 6 * 3600;
+
+  const lastBar = spy.bars.filter((b) => b.time < barCutoff).at(-1);
+  if (!lastBar) throw new Error("SPY has no completed bar");
+  const barDate = etDate(new Date(lastBar.time * 1000));
+  if (!closed) {
+    console.log(`Session ${etDate(new Date(start * 1000))} not closed yet — using bars through ${barDate}`);
+    return barDate;
+  }
   return spy.marketDate && spy.marketDate > barDate ? spy.marketDate : barDate;
 }
 
@@ -762,8 +886,8 @@ async function main(): Promise<void> {
     }
   }
 
-  // 1. Fetch NASDAQ symbols
-  console.log("Fetching NASDAQ symbols...");
+  // 1. Fetch symbols (market cap descending)
+  console.log("Fetching symbols from Yahoo...");
   let symbols: string[];
   if (process.env.TEST_SYMBOLS) {
     // 로컬 검증용: TEST_SYMBOLS="NVDA,RGTI,KOD" npx tsx scanner.ts
@@ -773,10 +897,10 @@ async function main(): Promise<void> {
     console.log(`TEST_SYMBOLS override: ${symbols.length} symbols`);
   } else {
     try {
-      symbols = await fetchNasdaqSymbols();
+      symbols = await loadUniverse();
       console.log(`Fetched ${symbols.length} symbols`);
     } catch (e) {
-      console.error("Failed to fetch NASDAQ symbols:", e);
+      console.error("Failed to fetch symbols:", e);
       process.exit(1);
     }
   }

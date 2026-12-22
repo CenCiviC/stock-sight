@@ -8,7 +8,8 @@ on:
   #
   # Yahoo는 장 마감 후 ET 21시 전후까지 당일 일봉을 close=null로 준다
   # (실시간 시세만 먼저 갱신). 그 전에 돌면 대부분 stale로 실패하므로
-  # 첫 실행을 서머타임/표준시 모두 ET 22시 이후로 둔다.
+  # 첫 실행을 서머타임/표준시 모두 ET 22시 이후로 둔다. 실행이 장중까지 밀리면
+  # scanner.ts가 진행 중인 봉을 버리고 직전 세션을 스캔한다.
   #   03:17 UTC = 23:17 EDT / 22:17 EST = 12:17 KST (화~토 본 실행)
   #   05:17 UTC = 01:17 EDT / 00:17 EST = 14:17 KST (화~토 예비)
   #   08:17 UTC = 04:17 EDT / 03:17 EST = 17:17 KST (화~토 예비)
@@ -21,7 +22,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write   # data/alerts/latest.json 자동 커밋용
+  contents: write   # data/ 자동 커밋용
 
 # 예비 cron이 밀려서 본 실행과 겹치면 push가 충돌한다 — 한 번에 하나씩.
 concurrency:
@@ -32,7 +33,7 @@ jobs:
   scan:
     name: Run Stock Scanner
     runs-on: ubuntu-latest
-    timeout-minutes: 60   # NASDAQ 5000종목 처리에 여유 있게
+    timeout-minutes: 60   # 미국 주식 5000종목 처리에 여유 있게
 
     steps:
       - name: Checkout repository
@@ -60,7 +61,7 @@ jobs:
         run: |
           git config user.name  "CenCiviC"
           git config user.email "rudqls513@gmail.com"
-          git add data/alerts/g1.json data/alerts/g1_history.json data/alerts/latest.json data/alerts/ema921.json
+          git add data/alerts/g1.json data/alerts/g1_history.json data/alerts/latest.json data/alerts/ema921.json data/universe.json
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
