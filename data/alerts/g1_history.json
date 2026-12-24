@@ -1,7 +1,39 @@
 {
-  "updatedAt": "2026-12-22T13:33:11.152Z",
+  "updatedAt": "2026-12-24T10:19:40.244Z",
   "keepDays": 120,
   "entries": [
+    {
+      "symbol": "MXL",
+      "close": 49.42,
+      "ema9": 49.0723,
+      "ema21": 49.0533,
+      "atrPct": 8.16,
+      "declinePct": 71.2,
+      "baseDays": 201,
+      "extPct": 0.75,
+      "belowDays": 1,
+      "atrRank252": 46.4,
+      "vexp63": 0.68,
+      "votes": 0,
+      "gcDays": null,
+      "signalDate": "2026-12-23"
+    },
+    {
+      "symbol": "RIOT",
+      "close": 17.81,
+      "ema9": 17.5195,
+      "ema21": 17.5061,
+      "atrPct": 7.75,
+      "declinePct": 61.6,
+      "baseDays": 186,
+      "extPct": 1.74,
+      "belowDays": 7,
+      "atrRank252": 42,
+      "vexp63": 0.88,
+      "votes": 0,
+      "gcDays": null,
+      "signalDate": "2026-12-23"
+    },
     {
       "symbol": "KLAC",
       "close": 147.04,
