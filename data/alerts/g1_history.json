@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:19:40.244Z",
+  "updatedAt": "2026-12-25T10:30:29.088Z",
   "keepDays": 120,
   "entries": [
     {
@@ -615,23 +615,6 @@
       "votes": 0,
       "gcDays": null,
       "signalDate": "2026-08-27",
-      "backfilled": true
-    },
-    {
-      "symbol": "MARA",
-      "close": 11.22,
-      "ema9": 10.816,
-      "ema21": 10.8015,
-      "atrPct": 8.36,
-      "declinePct": 71.6,
-      "baseDays": 139,
-      "extPct": 3.87,
-      "belowDays": 38,
-      "atrRank252": 54,
-      "vexp63": 1.17,
-      "votes": 2,
-      "gcDays": 47,
-      "signalDate": "2026-08-26",
       "backfilled": true
     }
   ]
