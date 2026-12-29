@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:30:29.088Z",
+  "updatedAt": "2026-12-29T10:57:46.519Z",
   "keepDays": 120,
   "entries": [
     {
@@ -598,23 +598,6 @@
       "votes": 1,
       "gcDays": null,
       "signalDate": "2026-08-31",
-      "backfilled": true
-    },
-    {
-      "symbol": "ONDS",
-      "close": 8.75,
-      "ema9": 8.5883,
-      "ema21": 8.5724,
-      "atrPct": 6.96,
-      "declinePct": 59.3,
-      "baseDays": 246,
-      "extPct": 2.07,
-      "belowDays": 1,
-      "atrRank252": 0.8,
-      "vexp63": 0.99,
-      "votes": 0,
-      "gcDays": null,
-      "signalDate": "2026-08-27",
       "backfilled": true
     }
   ]
