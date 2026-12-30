@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:57:46.519Z",
+  "updatedAt": "2026-12-30T10:49:16.421Z",
   "keepDays": 120,
   "entries": [
     {
@@ -581,23 +581,6 @@
       "votes": 0,
       "gcDays": null,
       "signalDate": "2026-09-02",
-      "backfilled": true
-    },
-    {
-      "symbol": "BTDR",
-      "close": 10.85,
-      "ema9": 10.6267,
-      "ema21": 10.6199,
-      "atrPct": 9.98,
-      "declinePct": 75.1,
-      "baseDays": 121,
-      "extPct": 2.17,
-      "belowDays": 1,
-      "atrRank252": 58.3,
-      "vexp63": 1.4,
-      "votes": 1,
-      "gcDays": null,
-      "signalDate": "2026-08-31",
       "backfilled": true
     }
   ]
