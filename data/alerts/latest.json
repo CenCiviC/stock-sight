@@ -1,2240 +1,1025 @@
 {
-  "scannedAt": "2026-12-30T10:49:16.423Z",
-  "scanDateET": "2026-12-29",
+  "scannedAt": "2026-12-31T10:50:53.622Z",
+  "scanDateET": "2026-12-30",
   "total": 5000,
-  "count": 248,
+  "count": 113,
   "alerts": [
     {
-      "symbol": "LLY",
-      "close": 1350.39,
-      "ema9": 1343.2824,
-      "sma50": 1366.1136,
-      "sma200": 1161.7196,
-      "ratio": 0.9833,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "AON",
-      "close": 331.05,
-      "ema9": 326.0109,
-      "sma50": 326.925,
-      "sma200": 325.886,
-      "ratio": 0.9972,
+      "symbol": "ALLE",
+      "close": 182.42,
+      "ema9": 182.3816,
+      "sma50": 185.0354,
+      "sma200": 155.4384,
+      "ratio": 0.9857,
       "daysOutside": 5
     },
     {
       "symbol": "GEHC",
-      "close": 79.96,
-      "ema9": 79.2185,
-      "sma50": 79.4878,
-      "sma200": 70.1362,
-      "ratio": 0.9966,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "ES",
-      "close": 70.28,
-      "ema9": 69.8187,
-      "sma50": 69.9416,
-      "sma200": 69.8164,
-      "ratio": 0.9982,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "FTV",
-      "close": 64.97,
-      "ema9": 64.6695,
-      "sma50": 64.9646,
-      "sma200": 60.5357,
-      "ratio": 0.9955,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "MKC",
-      "close": 47.63,
-      "ema9": 47.5799,
-      "sma50": 47.751,
-      "sma200": 49.7319,
-      "ratio": 0.9964,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "OGE",
-      "close": 50.45,
-      "ema9": 50.2799,
-      "sma50": 50.3072,
-      "sma200": 48.1162,
-      "ratio": 0.9995,
-      "daysOutside": 5
+      "close": 79.27,
+      "ema9": 79.2288,
+      "sma50": 79.678,
+      "sma200": 70.1717,
+      "ratio": 0.9944,
+      "daysOutside": 6
     },
     {
       "symbol": "PK",
-      "close": 16.73,
-      "ema9": 16.3232,
-      "sma50": 16.4024,
-      "sma200": 14.2586,
-      "ratio": 0.9952,
-      "daysOutside": 5
+      "close": 16.61,
+      "ema9": 16.3806,
+      "sma50": 16.4124,
+      "sma200": 14.2895,
+      "ratio": 0.9981,
+      "daysOutside": 6
     },
     {
       "symbol": "INN",
-      "close": 7.04,
-      "ema9": 6.9737,
-      "sma50": 7.0998,
-      "sma200": 6.11,
-      "ratio": 0.9822,
-      "daysOutside": 5
-    },
-    {
-      "symbol": "SO",
-      "close": 94.09,
-      "ema9": 93.4636,
-      "sma50": 93.3728,
-      "sma200": 92.6357,
-      "ratio": 1.001,
+      "close": 6.99,
+      "ema9": 6.977,
+      "sma50": 7.1064,
+      "sma200": 6.1239,
+      "ratio": 0.9818,
       "daysOutside": 6
     },
     {
       "symbol": "MAR",
-      "close": 408.67,
-      "ema9": 405.233,
-      "sma50": 412.0928,
-      "sma200": 372.7857,
-      "ratio": 0.9834,
-      "daysOutside": 6
+      "close": 408.38,
+      "ema9": 405.8624,
+      "sma50": 412.4464,
+      "sma200": 373.2184,
+      "ratio": 0.984,
+      "daysOutside": 7
     },
     {
       "symbol": "DUK",
-      "close": 128.91,
-      "ema9": 127.8873,
-      "sma50": 127.9126,
-      "sma200": 125.0881,
-      "ratio": 0.9998,
-      "daysOutside": 6
+      "close": 127.99,
+      "ema9": 127.9079,
+      "sma50": 128.087,
+      "sma200": 125.0608,
+      "ratio": 0.9986,
+      "daysOutside": 7
     },
     {
       "symbol": "RHP",
-      "close": 131.78,
-      "ema9": 130.7537,
-      "sma50": 134.3102,
-      "sma200": 121.058,
-      "ratio": 0.9735,
-      "daysOutside": 6
+      "close": 130.88,
+      "ema9": 130.779,
+      "sma50": 134.3898,
+      "sma200": 121.2551,
+      "ratio": 0.9731,
+      "daysOutside": 7
     },
     {
       "symbol": "REYN",
-      "close": 23.93,
-      "ema9": 23.5887,
-      "sma50": 24.2822,
-      "sma200": 23.4264,
-      "ratio": 0.9714,
-      "daysOutside": 6
-    },
-    {
-      "symbol": "OPCH",
-      "close": 31.53,
-      "ema9": 31.5026,
-      "sma50": 31.5406,
-      "sma200": 25.9189,
-      "ratio": 0.9988,
-      "daysOutside": 6
-    },
-    {
-      "symbol": "COLM",
-      "close": 67.26,
-      "ema9": 67.0461,
-      "sma50": 69.8208,
-      "sma200": 62.4319,
-      "ratio": 0.9603,
-      "daysOutside": 6
-    },
-    {
-      "symbol": "SHO",
-      "close": 12.45,
-      "ema9": 12.3493,
-      "sma50": 12.7518,
-      "sma200": 11.2756,
-      "ratio": 0.9684,
-      "daysOutside": 6
-    },
-    {
-      "symbol": "XHR",
-      "close": 20.35,
-      "ema9": 20.3152,
-      "sma50": 21.1394,
-      "sma200": 18.8107,
-      "ratio": 0.961,
-      "daysOutside": 6
-    },
-    {
-      "symbol": "WMT",
-      "close": 124.61,
-      "ema9": 123.5793,
-      "sma50": 124.7722,
-      "sma200": 118.815,
-      "ratio": 0.9904,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "COST",
-      "close": 1056.83,
-      "ema9": 1048.3879,
-      "sma50": 1055.3674,
-      "sma200": 987.4048,
-      "ratio": 0.9934,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "GSK",
-      "close": 49.08,
-      "ema9": 49.0647,
-      "sma50": 49.9238,
-      "sma200": 51.2512,
-      "ratio": 0.9828,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "HLT",
-      "close": 358.21,
-      "ema9": 356.2832,
-      "sma50": 363.0414,
-      "sma200": 332.7155,
-      "ratio": 0.9814,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "CL",
-      "close": 95.8,
-      "ema9": 95.7551,
-      "sma50": 96.801,
-      "sma200": 90.7774,
-      "ratio": 0.9892,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "ED",
-      "close": 117.88,
-      "ema9": 116.8803,
-      "sma50": 117.596,
-      "sma200": 110.8835,
-      "ratio": 0.9939,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "PPG",
-      "close": 117.35,
-      "ema9": 116.8317,
-      "sma50": 119.3276,
-      "sma200": 112.9956,
-      "ratio": 0.9791,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "MANH",
-      "close": 236.94,
-      "ema9": 234.9424,
-      "sma50": 245.9114,
-      "sma200": 186.1361,
-      "ratio": 0.9554,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "AOS",
-      "close": 61.72,
-      "ema9": 61.6523,
-      "sma50": 63.4918,
-      "sma200": 61.2947,
+      "close": 23.63,
+      "ema9": 23.597,
+      "sma50": 24.3028,
+      "sma200": 23.4378,
       "ratio": 0.971,
       "daysOutside": 7
     },
     {
-      "symbol": "PECO",
-      "close": 40.24,
-      "ema9": 39.8168,
-      "sma50": 39.851,
-      "sma200": 39.7321,
-      "ratio": 0.9991,
+      "symbol": "OPCH",
+      "close": 31.51,
+      "ema9": 31.5041,
+      "sma50": 31.5466,
+      "sma200": 25.9295,
+      "ratio": 0.9987,
       "daysOutside": 7
     },
     {
-      "symbol": "TREX",
-      "close": 51.09,
-      "ema9": 50.7991,
-      "sma50": 51.8214,
-      "sma200": 45.2741,
-      "ratio": 0.9803,
-      "daysOutside": 7
+      "symbol": "COST",
+      "close": 1053.83,
+      "ema9": 1049.4763,
+      "sma50": 1056.5334,
+      "sma200": 987.6652,
+      "ratio": 0.9933,
+      "daysOutside": 8
     },
     {
-      "symbol": "FHI",
-      "close": 60.06,
-      "ema9": 59.4694,
-      "sma50": 60.3112,
-      "sma200": 58.6859,
-      "ratio": 0.986,
-      "daysOutside": 7
+      "symbol": "HLT",
+      "close": 357.42,
+      "ema9": 356.5105,
+      "sma50": 363.269,
+      "sma200": 333.0226,
+      "ratio": 0.9814,
+      "daysOutside": 8
     },
     {
-      "symbol": "SKT",
-      "close": 37.47,
-      "ema9": 37.1631,
-      "sma50": 37.8086,
-      "sma200": 37.4275,
-      "ratio": 0.9829,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "FA",
-      "close": 21.195,
-      "ema9": 21.0574,
-      "sma50": 21.4152,
-      "sma200": 18.2664,
-      "ratio": 0.9833,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "CARG",
-      "close": 32.86,
-      "ema9": 32.7734,
-      "sma50": 32.9537,
-      "sma200": 33.2856,
-      "ratio": 0.9945,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "FCPT",
-      "close": 22.93,
-      "ema9": 22.7643,
-      "sma50": 22.7868,
-      "sma200": 24.0687,
-      "ratio": 0.999,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "RLJ",
-      "close": 12.01,
-      "ema9": 11.9513,
-      "sma50": 12.5254,
-      "sma200": 10.8224,
-      "ratio": 0.9542,
-      "daysOutside": 7
-    },
-    {
-      "symbol": "YEXT",
-      "close": 7.23,
-      "ema9": 7.162,
-      "sma50": 7.4294,
-      "sma200": 5.6371,
-      "ratio": 0.964,
-      "daysOutside": 7
+      "symbol": "MANH",
+      "close": 240.16,
+      "ema9": 235.986,
+      "sma50": 246.206,
+      "sma200": 186.6308,
+      "ratio": 0.9585,
+      "daysOutside": 8
     },
     {
       "symbol": "KO",
-      "close": 94.7,
-      "ema9": 94.0988,
-      "sma50": 95.1272,
-      "sma200": 85.8842,
-      "ratio": 0.9892,
-      "daysOutside": 8
+      "close": 94.11,
+      "ema9": 94.1011,
+      "sma50": 95.141,
+      "sma200": 85.9657,
+      "ratio": 0.9891,
+      "daysOutside": 9
     },
     {
       "symbol": "GILD",
-      "close": 165.89,
-      "ema9": 162.7572,
-      "sma50": 166.0342,
-      "sma200": 144.5588,
-      "ratio": 0.9803,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "MDLZ",
-      "close": 64.4,
-      "ema9": 63.8328,
-      "sma50": 65.2004,
-      "sma200": 61.7381,
-      "ratio": 0.979,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "CP",
-      "close": 93.33,
-      "ema9": 91.9256,
-      "sma50": 91.74,
-      "sma200": 88.4036,
-      "ratio": 1.002,
-      "daysOutside": 8
+      "close": 164.59,
+      "ema9": 163.1238,
+      "sma50": 166.2646,
+      "sma200": 144.6557,
+      "ratio": 0.9811,
+      "daysOutside": 9
     },
     {
       "symbol": "ALL",
-      "close": 264.74,
-      "ema9": 260.5744,
-      "sma50": 260.753,
-      "sma200": 239.9446,
-      "ratio": 0.9993,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "KHC",
-      "close": 24.64,
-      "ema9": 24.2521,
-      "sma50": 24.6676,
-      "sma200": 24.0418,
-      "ratio": 0.9832,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "BBY",
-      "close": 95.12,
-      "ema9": 94.3704,
-      "sma50": 98.6852,
-      "sma200": 81.9421,
-      "ratio": 0.9563,
-      "daysOutside": 8
+      "close": 263.38,
+      "ema9": 261.1355,
+      "sma50": 261.0836,
+      "sma200": 240.2224,
+      "ratio": 1.0002,
+      "daysOutside": 9
     },
     {
       "symbol": "TSCO",
-      "close": 36.69,
-      "ema9": 35.9668,
-      "sma50": 36.0166,
-      "sma200": 34.947,
-      "ratio": 0.9986,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "LNT",
-      "close": 70.97,
-      "ema9": 70.6561,
-      "sma50": 71.4684,
-      "sma200": 71.0967,
-      "ratio": 0.9886,
-      "daysOutside": 8
+      "close": 36.15,
+      "ema9": 36.0035,
+      "sma50": 36.0834,
+      "sma200": 34.8838,
+      "ratio": 0.9978,
+      "daysOutside": 9
     },
     {
       "symbol": "BALL",
-      "close": 65.77,
-      "ema9": 64.4024,
-      "sma50": 65.0328,
-      "sma200": 61.4177,
-      "ratio": 0.9903,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "HST",
-      "close": 24.45,
-      "ema9": 24.2503,
-      "sma50": 24.9994,
-      "sma200": 23.0754,
-      "ratio": 0.97,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "SJM",
-      "close": 130.27,
-      "ema9": 128.5746,
-      "sma50": 130.2964,
-      "sma200": 115.7448,
-      "ratio": 0.9868,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "REG",
-      "close": 73.84,
-      "ema9": 73.4841,
-      "sma50": 74.4944,
-      "sma200": 76.5425,
-      "ratio": 0.9864,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "FRT",
-      "close": 110.69,
-      "ema9": 109.9791,
-      "sma50": 110.9216,
-      "sma200": 114.3166,
-      "ratio": 0.9915,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "ALV",
-      "close": 118.77,
-      "ema9": 118.3025,
-      "sma50": 118.7892,
-      "sma200": 117.9436,
-      "ratio": 0.9959,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "LEVI",
-      "close": 21.83,
-      "ema9": 21.8237,
-      "sma50": 22.8242,
-      "sma200": 22.1487,
-      "ratio": 0.9562,
-      "daysOutside": 8
+      "close": 64.78,
+      "ema9": 64.4779,
+      "sma50": 65.0516,
+      "sma200": 61.4311,
+      "ratio": 0.9912,
+      "daysOutside": 9
     },
     {
       "symbol": "WH",
-      "close": 76.44,
-      "ema9": 76.1477,
-      "sma50": 77.7952,
-      "sma200": 77.9362,
-      "ratio": 0.9788,
-      "daysOutside": 8
+      "close": 76.32,
+      "ema9": 76.1821,
+      "sma50": 77.7978,
+      "sma200": 77.9392,
+      "ratio": 0.9792,
+      "daysOutside": 9
     },
     {
       "symbol": "KBR",
-      "close": 36.7,
-      "ema9": 36.3948,
-      "sma50": 36.63,
-      "sma200": 36.009,
-      "ratio": 0.9936,
-      "daysOutside": 8
+      "close": 37.3,
+      "ema9": 36.5758,
+      "sma50": 36.6408,
+      "sma200": 36.0127,
+      "ratio": 0.9982,
+      "daysOutside": 9
     },
     {
       "symbol": "CNK",
-      "close": 39.03,
-      "ema9": 38.8954,
-      "sma50": 39.277,
-      "sma200": 34.0262,
-      "ratio": 0.9903,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "ABM",
-      "close": 53.89,
-      "ema9": 53.391,
-      "sma50": 53.8448,
-      "sma200": 46.7074,
-      "ratio": 0.9916,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "UE",
-      "close": 20.3,
-      "ema9": 20.0936,
-      "sma50": 20.2862,
-      "sma200": 21.2486,
-      "ratio": 0.9905,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "DXC",
-      "close": 14.75,
-      "ema9": 14.5479,
-      "sma50": 14.8306,
-      "sma200": 11.7801,
-      "ratio": 0.9809,
-      "daysOutside": 8
+      "close": 38.95,
+      "ema9": 38.9063,
+      "sma50": 39.276,
+      "sma200": 34.089,
+      "ratio": 0.9906,
+      "daysOutside": 9
     },
     {
       "symbol": "PEB",
-      "close": 20.52,
-      "ema9": 20.3412,
-      "sma50": 21.2302,
-      "sma200": 17.8837,
-      "ratio": 0.9581,
-      "daysOutside": 8
+      "close": 20.39,
+      "ema9": 20.351,
+      "sma50": 21.236,
+      "sma200": 17.926,
+      "ratio": 0.9583,
+      "daysOutside": 9
+    },
+    {
+      "symbol": "DXC",
+      "close": 14.59,
+      "ema9": 14.5563,
+      "sma50": 14.8372,
+      "sma200": 11.7947,
+      "ratio": 0.9811,
+      "daysOutside": 9
     },
     {
       "symbol": "PLGO",
-      "close": 27.15,
-      "ema9": 26.868,
-      "sma50": 27.0396,
-      "sma200": 24.004,
-      "ratio": 0.9937,
-      "daysOutside": 8
-    },
-    {
-      "symbol": "NOMD",
-      "close": 12.03,
-      "ema9": 11.8727,
-      "sma50": 11.8454,
-      "sma200": 10.9727,
-      "ratio": 1.0023,
-      "daysOutside": 8
+      "close": 27.2,
+      "ema9": 26.9344,
+      "sma50": 27.082,
+      "sma200": 24.0452,
+      "ratio": 0.9945,
+      "daysOutside": 9
     },
     {
       "symbol": "LIN",
-      "close": 511.96,
-      "ema9": 505.8799,
-      "sma50": 512.777,
-      "sma200": 501.0653,
-      "ratio": 0.9865,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "NEE",
-      "close": 84.15,
-      "ema9": 83.2744,
-      "sma50": 83.8186,
-      "sma200": 86.2219,
-      "ratio": 0.9935,
-      "daysOutside": 9
+      "close": 506.27,
+      "ema9": 505.9579,
+      "sma50": 512.8336,
+      "sma200": 501.1096,
+      "ratio": 0.9866,
+      "daysOutside": 10
     },
     {
       "symbol": "SONY",
-      "close": 26.4,
-      "ema9": 26.1677,
-      "sma50": 26.3082,
-      "sma200": 23.1206,
-      "ratio": 0.9947,
-      "daysOutside": 9
+      "close": 26.39,
+      "ema9": 26.2121,
+      "sma50": 26.3406,
+      "sma200": 23.1443,
+      "ratio": 0.9951,
+      "daysOutside": 10
     },
     {
       "symbol": "CB",
-      "close": 365.1,
-      "ema9": 361.1974,
-      "sma50": 366.2518,
-      "sma200": 343.179,
-      "ratio": 0.9862,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "NGG",
-      "close": 80.98,
-      "ema9": 80.8722,
-      "sma50": 82.058,
-      "sma200": 82.1231,
-      "ratio": 0.9855,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "ITW",
-      "close": 281.54,
-      "ema9": 278.4834,
-      "sma50": 280.5838,
-      "sma200": 271.1056,
-      "ratio": 0.9925,
-      "daysOutside": 9
+      "close": 364.23,
+      "ema9": 361.8039,
+      "sma50": 366.411,
+      "sma200": 343.3496,
+      "ratio": 0.9874,
+      "daysOutside": 10
     },
     {
       "symbol": "TRV",
-      "close": 388.22,
-      "ema9": 384.9213,
-      "sma50": 395.1694,
-      "sma200": 349.821,
-      "ratio": 0.9741,
-      "daysOutside": 9
+      "close": 385.44,
+      "ema9": 385.0251,
+      "sma50": 395.1692,
+      "sma200": 350.2249,
+      "ratio": 0.9743,
+      "daysOutside": 10
     },
     {
       "symbol": "ORLY",
-      "close": 90.84,
-      "ema9": 89.2777,
-      "sma50": 90.7714,
-      "sma200": 89.6859,
-      "ratio": 0.9835,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "FAST",
-      "close": 52.4,
-      "ema9": 52.1531,
-      "sma50": 52.7644,
-      "sma200": 48.6963,
-      "ratio": 0.9884,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "D",
-      "close": 67.07,
-      "ema9": 66.341,
-      "sma50": 66.6118,
-      "sma200": 65.7046,
-      "ratio": 0.9959,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "XEL",
-      "close": 79.73,
-      "ema9": 79.1191,
-      "sma50": 79.3984,
-      "sma200": 78.3677,
-      "ratio": 0.9965,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "WAB",
-      "close": 289.93,
-      "ema9": 287.6518,
-      "sma50": 287.8526,
-      "sma200": 276.6114,
-      "ratio": 0.9993,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "EXC",
-      "close": 44.14,
-      "ema9": 43.9036,
-      "sma50": 45.0184,
-      "sma200": 45.3123,
-      "ratio": 0.9752,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "WCN",
-      "close": 175.84,
-      "ema9": 173.913,
-      "sma50": 181.0348,
-      "sma200": 166.2284,
-      "ratio": 0.9607,
-      "daysOutside": 9
+      "close": 89.78,
+      "ema9": 89.3781,
+      "sma50": 90.7856,
+      "sma200": 89.6825,
+      "ratio": 0.9845,
+      "daysOutside": 10
     },
     {
       "symbol": "PAYX",
-      "close": 114.23,
-      "ema9": 111.7685,
-      "sma50": 113.6342,
-      "sma200": 106.5647,
-      "ratio": 0.9836,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "SYY",
-      "close": 79.49,
-      "ema9": 78.5414,
-      "sma50": 79.5438,
-      "sma200": 79.2008,
+      "close": 114.3,
+      "ema9": 112.2748,
+      "sma50": 113.7052,
+      "sma200": 106.6708,
       "ratio": 0.9874,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "AEE",
-      "close": 109.28,
-      "ema9": 108.569,
-      "sma50": 110.5726,
-      "sma200": 109.111,
-      "ratio": 0.9819,
-      "daysOutside": 9
+      "daysOutside": 10
     },
     {
       "symbol": "WRB",
-      "close": 75.17,
-      "ema9": 74.2527,
-      "sma50": 75.4818,
-      "sma200": 70.4929,
-      "ratio": 0.9837,
-      "daysOutside": 9
+      "close": 74.79,
+      "ema9": 74.3601,
+      "sma50": 75.496,
+      "sma200": 70.5242,
+      "ratio": 0.985,
+      "daysOutside": 10
     },
     {
       "symbol": "CINF",
-      "close": 181.17,
-      "ema9": 179.5145,
-      "sma50": 183.3458,
-      "sma200": 172.3745,
-      "ratio": 0.9791,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "CNP",
-      "close": 40.69,
-      "ema9": 40.3916,
-      "sma50": 40.6898,
-      "sma200": 41.3821,
-      "ratio": 0.9927,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "GPN",
-      "close": 89.14,
-      "ema9": 89.0097,
-      "sma50": 90.482,
-      "sma200": 80.4326,
-      "ratio": 0.9837,
-      "daysOutside": 9
+      "close": 180.17,
+      "ema9": 179.6456,
+      "sma50": 183.5514,
+      "sma200": 172.4425,
+      "ratio": 0.9787,
+      "daysOutside": 10
     },
     {
       "symbol": "LUV",
-      "close": 42.81,
-      "ema9": 42.8014,
-      "sma50": 43.982,
-      "sma200": 42.8791,
-      "ratio": 0.9732,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "EFX",
-      "close": 172.72,
-      "ema9": 171.9576,
-      "sma50": 179.2456,
-      "sma200": 172.8339,
-      "ratio": 0.9593,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "LAMR",
-      "close": 153.2,
-      "ema9": 152.633,
-      "sma50": 155.5302,
-      "sma200": 149.3449,
-      "ratio": 0.9814,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "SWK",
-      "close": 101.56,
-      "ema9": 101.2644,
-      "sma50": 105.6316,
-      "sma200": 90.3462,
-      "ratio": 0.9587,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "AVY",
-      "close": 176.59,
-      "ema9": 175.4941,
-      "sma50": 182.6956,
-      "sma200": 170.9781,
-      "ratio": 0.9606,
-      "daysOutside": 9
+      "close": 43.76,
+      "ema9": 42.9931,
+      "sma50": 44.0812,
+      "sma200": 42.8968,
+      "ratio": 0.9753,
+      "daysOutside": 10
     },
     {
       "symbol": "PAYC",
-      "close": 250.88,
-      "ema9": 246.5552,
-      "sma50": 250.6916,
-      "sma200": 186.9032,
-      "ratio": 0.9835,
-      "daysOutside": 9
+      "close": 253.87,
+      "ema9": 248.0181,
+      "sma50": 250.709,
+      "sma200": 187.5552,
+      "ratio": 0.9893,
+      "daysOutside": 10
     },
     {
       "symbol": "FDS",
-      "close": 309.96,
-      "ema9": 308.1322,
-      "sma50": 319.7872,
-      "sma200": 268.5361,
-      "ratio": 0.9636,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "OBDC",
-      "close": 10.72,
-      "ema9": 10.5792,
-      "sma50": 10.576,
-      "sma200": 10.9509,
-      "ratio": 1.0003,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "SLGN",
-      "close": 38.53,
-      "ema9": 38.2772,
-      "sma50": 40.0348,
-      "sma200": 40.2623,
-      "ratio": 0.9561,
-      "daysOutside": 9
+      "close": 310.84,
+      "ema9": 308.6738,
+      "sma50": 319.9398,
+      "sma200": 269.053,
+      "ratio": 0.9648,
+      "daysOutside": 10
     },
     {
       "symbol": "PLNT",
-      "close": 54.8,
-      "ema9": 54.5345,
-      "sma50": 56.2408,
-      "sma200": 55.79,
-      "ratio": 0.9697,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "PII",
-      "close": 59.97,
-      "ema9": 59.5851,
-      "sma50": 61.3882,
-      "sma200": 62.3724,
-      "ratio": 0.9706,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "AEO",
-      "close": 19.48,
-      "ema9": 19.449,
-      "sma50": 20.2156,
-      "sma200": 17.8643,
-      "ratio": 0.9621,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "SPNT",
-      "close": 26.71,
-      "ema9": 25.969,
-      "sma50": 26.0578,
-      "sma200": 24.1507,
-      "ratio": 0.9966,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "FSK",
-      "close": 10.96,
-      "ema9": 10.845,
-      "sma50": 11.048,
-      "sma200": 11.0212,
-      "ratio": 0.9816,
-      "daysOutside": 9
+      "close": 54.83,
+      "ema9": 54.5936,
+      "sma50": 56.2796,
+      "sma200": 55.6876,
+      "ratio": 0.97,
+      "daysOutside": 10
     },
     {
       "symbol": "TDC",
-      "close": 32.72,
-      "ema9": 32.5671,
-      "sma50": 34.0056,
-      "sma200": 30.7863,
-      "ratio": 0.9577,
-      "daysOutside": 9
+      "close": 33.06,
+      "ema9": 32.6657,
+      "sma50": 34.0398,
+      "sma200": 30.8182,
+      "ratio": 0.9596,
+      "daysOutside": 10
+    },
+    {
+      "symbol": "SPNT",
+      "close": 26.19,
+      "ema9": 26.0132,
+      "sma50": 26.0774,
+      "sma200": 24.1801,
+      "ratio": 0.9975,
+      "daysOutside": 10
     },
     {
       "symbol": "NWL",
-      "close": 5.72,
-      "ema9": 5.4975,
-      "sma50": 5.6734,
-      "sma200": 5.0991,
-      "ratio": 0.969,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "IVT",
-      "close": 30.79,
-      "ema9": 30.6015,
-      "sma50": 30.955,
-      "sma200": 32.285,
-      "ratio": 0.9886,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "CNXC",
-      "close": 30.43,
-      "ema9": 29.6196,
-      "sma50": 30.8484,
-      "sma200": 27.5046,
-      "ratio": 0.9602,
-      "daysOutside": 9
+      "close": 5.58,
+      "ema9": 5.514,
+      "sma50": 5.6742,
+      "sma200": 5.1075,
+      "ratio": 0.9718,
+      "daysOutside": 10
     },
     {
       "symbol": "AGIO",
-      "close": 30.94,
-      "ema9": 30.5045,
-      "sma50": 32.0398,
-      "sma200": 32.2528,
-      "ratio": 0.9521,
-      "daysOutside": 9
-    },
-    {
-      "symbol": "AAPL",
-      "close": 343.4,
-      "ema9": 341.5919,
-      "sma50": 345.7226,
-      "sma200": 313.2185,
-      "ratio": 0.9881,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "NVS",
-      "close": 151.08,
-      "ema9": 150.9268,
-      "sma50": 155.0022,
-      "sma200": 151.4147,
-      "ratio": 0.9737,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "PGR",
-      "close": 232.33,
-      "ema9": 228.6785,
-      "sma50": 229.3362,
-      "sma200": 214.0218,
-      "ratio": 0.9971,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "MCO",
-      "close": 482.41,
-      "ema9": 480.5146,
-      "sma50": 487.7794,
-      "sma200": 470.1386,
-      "ratio": 0.9851,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "CNI",
-      "close": 124.21,
-      "ema9": 122.4557,
-      "sma50": 124.4222,
-      "sma200": 119.4784,
-      "ratio": 0.9842,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "FDX",
-      "close": 315.19,
-      "ema9": 308.7983,
-      "sma50": 310.343,
-      "sma200": 310.0831,
-      "ratio": 0.995,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "APD",
-      "close": 297.07,
-      "ema9": 294.9757,
-      "sma50": 306.039,
-      "sma200": 296.1265,
-      "ratio": 0.9639,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "AFL",
-      "close": 117.29,
-      "ema9": 116.149,
-      "sma50": 122.0074,
-      "sma200": 117.9164,
-      "ratio": 0.952,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "GRMN",
-      "close": 285.73,
-      "ema9": 281.8745,
-      "sma50": 282.8258,
-      "sma200": 265.4692,
-      "ratio": 0.9966,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "DOV",
-      "close": 196.95,
-      "ema9": 196.7252,
-      "sma50": 203.2184,
-      "sma200": 206.972,
-      "ratio": 0.968,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "NI",
-      "close": 43.69,
-      "ema9": 43.3124,
-      "sma50": 44.1116,
-      "sma200": 44.6675,
-      "ratio": 0.9819,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "PKG",
-      "close": 235.01,
-      "ema9": 232.9973,
-      "sma50": 243.9886,
-      "sma200": 232.306,
-      "ratio": 0.955,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "EVRG",
-      "close": 84.37,
-      "ema9": 83.6804,
-      "sma50": 85.4812,
-      "sma200": 83.2651,
-      "ratio": 0.9789,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "BEN",
-      "close": 31.49,
-      "ema9": 31.4159,
-      "sma50": 32.8378,
-      "sma200": 31.5825,
+      "close": 30.85,
+      "ema9": 30.5736,
+      "sma50": 31.9588,
+      "sma200": 32.2628,
       "ratio": 0.9567,
       "daysOutside": 10
     },
     {
-      "symbol": "TPG",
-      "close": 47.38,
-      "ema9": 46.6337,
-      "sma50": 46.63,
-      "sma200": 44.8414,
-      "ratio": 1.0001,
-      "daysOutside": 10
+      "symbol": "PGR",
+      "close": 231.75,
+      "ema9": 229.2928,
+      "sma50": 229.589,
+      "sma200": 214.157,
+      "ratio": 0.9987,
+      "daysOutside": 11
+    },
+    {
+      "symbol": "MCO",
+      "close": 480.68,
+      "ema9": 480.5477,
+      "sma50": 487.7678,
+      "sma200": 470.3786,
+      "ratio": 0.9852,
+      "daysOutside": 11
+    },
+    {
+      "symbol": "CNI",
+      "close": 123.85,
+      "ema9": 122.7346,
+      "sma50": 124.4974,
+      "sma200": 119.5666,
+      "ratio": 0.9858,
+      "daysOutside": 11
+    },
+    {
+      "symbol": "FDX",
+      "close": 310.75,
+      "ema9": 309.1886,
+      "sma50": 310.6824,
+      "sma200": 310.2172,
+      "ratio": 0.9952,
+      "daysOutside": 11
+    },
+    {
+      "symbol": "AFL",
+      "close": 116.71,
+      "ema9": 116.2612,
+      "sma50": 121.9682,
+      "sma200": 117.9544,
+      "ratio": 0.9532,
+      "daysOutside": 11
+    },
+    {
+      "symbol": "GRMN",
+      "close": 287.82,
+      "ema9": 283.0636,
+      "sma50": 282.859,
+      "sma200": 265.7342,
+      "ratio": 1.0007,
+      "daysOutside": 11
     },
     {
       "symbol": "CXT",
-      "close": 54.06,
-      "ema9": 53.4773,
-      "sma50": 55.802,
-      "sma200": 48.8358,
-      "ratio": 0.9583,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "CERT",
-      "close": 10.86,
-      "ema9": 10.7663,
-      "sma50": 10.9416,
-      "sma200": 7.9394,
-      "ratio": 0.984,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "CRI",
-      "close": 34.79,
-      "ema9": 33.9006,
-      "sma50": 33.83,
-      "sma200": 35.6504,
-      "ratio": 1.0021,
-      "daysOutside": 10
+      "close": 54.14,
+      "ema9": 53.6098,
+      "sma50": 55.7498,
+      "sma200": 48.8964,
+      "ratio": 0.9616,
+      "daysOutside": 11
     },
     {
       "symbol": "MITK",
-      "close": 18.15,
-      "ema9": 17.6289,
-      "sma50": 17.7974,
-      "sma200": 16.9084,
-      "ratio": 0.9905,
-      "daysOutside": 10
-    },
-    {
-      "symbol": "AHRT",
-      "close": 6.09,
-      "ema9": 6.0683,
-      "sma50": 6.194,
-      "sma200": 6.3746,
-      "ratio": 0.9797,
-      "daysOutside": 10
+      "close": 19.04,
+      "ema9": 17.9112,
+      "sma50": 17.844,
+      "sma200": 16.9334,
+      "ratio": 1.0038,
+      "daysOutside": 11
     },
     {
       "symbol": "UNP",
-      "close": 293.47,
-      "ema9": 288.6548,
-      "sma50": 294.4596,
-      "sma200": 279.2256,
-      "ratio": 0.9803,
-      "daysOutside": 11
+      "close": 291.18,
+      "ema9": 289.1598,
+      "sma50": 294.543,
+      "sma200": 279.4705,
+      "ratio": 0.9817,
+      "daysOutside": 12
     },
     {
       "symbol": "CSX",
-      "close": 50.13,
-      "ema9": 49.1557,
-      "sma50": 50.3344,
-      "sma200": 47.674,
-      "ratio": 0.9766,
-      "daysOutside": 11
+      "close": 49.62,
+      "ema9": 49.2485,
+      "sma50": 50.3692,
+      "sma200": 47.7232,
+      "ratio": 0.9778,
+      "daysOutside": 12
     },
     {
       "symbol": "NSC",
-      "close": 334.79,
-      "ema9": 327.9701,
-      "sma50": 328.2758,
-      "sma200": 319.8272,
-      "ratio": 0.9991,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "APO",
-      "close": 116.76,
-      "ema9": 115.5404,
-      "sma50": 116.8204,
-      "sma200": 122.2911,
-      "ratio": 0.989,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "AEP",
-      "close": 126.41,
-      "ema9": 125.4807,
-      "sma50": 127.0956,
-      "sma200": 128.3017,
-      "ratio": 0.9873,
-      "daysOutside": 11
+      "close": 331.41,
+      "ema9": 328.6581,
+      "sma50": 328.4344,
+      "sma200": 320.0307,
+      "ratio": 1.0007,
+      "daysOutside": 12
     },
     {
       "symbol": "ETR",
-      "close": 106.77,
-      "ema9": 105.275,
-      "sma50": 107.2694,
-      "sma200": 108.7869,
-      "ratio": 0.9814,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "ERIC",
-      "close": 10.64,
-      "ema9": 10.5047,
-      "sma50": 10.473,
-      "sma200": 10.8522,
-      "ratio": 1.003,
-      "daysOutside": 11
+      "close": 105.57,
+      "ema9": 105.334,
+      "sma50": 107.3048,
+      "sma200": 108.7839,
+      "ratio": 0.9816,
+      "daysOutside": 12
     },
     {
       "symbol": "ACGL",
-      "close": 103.58,
-      "ema9": 102.4843,
-      "sma50": 105.162,
-      "sma200": 98.6224,
-      "ratio": 0.9745,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "ATO",
-      "close": 166.42,
-      "ema9": 165.7595,
-      "sma50": 170.19,
-      "sma200": 173.0119,
-      "ratio": 0.974,
-      "daysOutside": 11
+      "close": 103.47,
+      "ema9": 102.6815,
+      "sma50": 105.2218,
+      "sma200": 98.6712,
+      "ratio": 0.9759,
+      "daysOutside": 12
     },
     {
       "symbol": "CTSH",
-      "close": 61.41,
-      "ema9": 60.6088,
-      "sma50": 63.2002,
-      "sma200": 56.9894,
-      "ratio": 0.959,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "FE",
-      "close": 45.94,
-      "ema9": 45.4859,
-      "sma50": 46.346,
-      "sma200": 47.0225,
-      "ratio": 0.9814,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "ORI",
-      "close": 39.15,
-      "ema9": 38.6154,
-      "sma50": 39.276,
-      "sma200": 40.0503,
-      "ratio": 0.9832,
-      "daysOutside": 11
+      "close": 61.02,
+      "ema9": 60.691,
+      "sma50": 63.0848,
+      "sma200": 56.9892,
+      "ratio": 0.9621,
+      "daysOutside": 12
     },
     {
       "symbol": "AXS",
-      "close": 102.06,
-      "ema9": 100.9642,
-      "sma50": 103.948,
-      "sma200": 102.2064,
-      "ratio": 0.9713,
-      "daysOutside": 11
+      "close": 101.51,
+      "ema9": 101.0734,
+      "sma50": 103.984,
+      "sma200": 102.2096,
+      "ratio": 0.972,
+      "daysOutside": 12
     },
     {
       "symbol": "CNX",
-      "close": 34.29,
-      "ema9": 33.9405,
-      "sma50": 35.4494,
-      "sma200": 35.5885,
-      "ratio": 0.9574,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "HASI",
-      "close": 37.4,
-      "ema9": 37.0703,
-      "sma50": 37.4932,
-      "sma200": 38.4836,
-      "ratio": 0.9887,
-      "daysOutside": 11
-    },
-    {
-      "symbol": "HHH",
-      "close": 73.44,
-      "ema9": 73.2699,
-      "sma50": 76.018,
-      "sma200": 68.689,
-      "ratio": 0.9638,
-      "daysOutside": 11
+      "close": 34.01,
+      "ema9": 33.9544,
+      "sma50": 35.416,
+      "sma200": 35.5487,
+      "ratio": 0.9587,
+      "daysOutside": 12
     },
     {
       "symbol": "HGTY",
       "close": 15.71,
-      "ema9": 15.5532,
-      "sma50": 15.9582,
-      "sma200": 12.8998,
-      "ratio": 0.9746,
-      "daysOutside": 11
+      "ema9": 15.5845,
+      "sma50": 15.9612,
+      "sma200": 12.9266,
+      "ratio": 0.9764,
+      "daysOutside": 12
     },
     {
       "symbol": "WKC",
-      "close": 35.74,
-      "ema9": 35.4124,
-      "sma50": 36.0724,
-      "sma200": 32.7892,
-      "ratio": 0.9817,
-      "daysOutside": 11
+      "close": 35.56,
+      "ema9": 35.4419,
+      "sma50": 36.0712,
+      "sma200": 32.854,
+      "ratio": 0.9826,
+      "daysOutside": 12
     },
     {
       "symbol": "JNJ",
-      "close": 259.8,
-      "ema9": 257.772,
-      "sma50": 267.4184,
-      "sma200": 253.2382,
-      "ratio": 0.9639,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "BLK",
-      "close": 1138.9399,
-      "ema9": 1125.6227,
-      "sma50": 1147.7052,
-      "sma200": 1079.5517,
-      "ratio": 0.9808,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "DE",
-      "close": 636.11,
-      "ema9": 633.8563,
-      "sma50": 647.2128,
-      "sma200": 618.4818,
-      "ratio": 0.9794,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "EMR",
-      "close": 164.95,
-      "ema9": 162.7123,
-      "sma50": 162.5018,
-      "sma200": 149.8369,
-      "ratio": 1.0013,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "KKR",
-      "close": 93.26,
-      "ema9": 92.5544,
-      "sma50": 93.592,
-      "sma200": 96.8705,
-      "ratio": 0.9889,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "KDP",
-      "close": 33.5,
-      "ema9": 33.2481,
-      "sma50": 34.7722,
-      "sma200": 31.2406,
-      "ratio": 0.9562,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "PYPL",
-      "close": 56.49,
-      "ema9": 56.1135,
-      "sma50": 57.0982,
-      "sma200": 51.9951,
-      "ratio": 0.9828,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "AIG",
-      "close": 77.62,
-      "ema9": 76.5858,
-      "sma50": 79.5324,
-      "sma200": 77.2703,
-      "ratio": 0.963,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "HIG",
-      "close": 129.56,
-      "ema9": 128.2444,
-      "sma50": 133.4606,
-      "sma200": 134.5392,
-      "ratio": 0.9609,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "IEX",
-      "close": 231.72,
-      "ema9": 230.3853,
-      "sma50": 231.6666,
-      "sma200": 221.8672,
-      "ratio": 0.9945,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "CNA",
-      "close": 46.81,
-      "ema9": 46.3199,
-      "sma50": 47.5006,
-      "sma200": 47.5583,
-      "ratio": 0.9751,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "IVZ",
-      "close": 28.06,
-      "ema9": 27.9575,
-      "sma50": 28.2978,
-      "sma200": 28.3362,
-      "ratio": 0.988,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "PNW",
-      "close": 99.97,
-      "ema9": 99.5915,
-      "sma50": 102.9736,
-      "sma200": 101.4904,
-      "ratio": 0.9672,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "HZN",
-      "close": 77.27,
-      "ema9": 76.7709,
-      "sma50": 80.2532,
-      "sma200": 74.8495,
-      "ratio": 0.9566,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "CBC",
-      "close": 34.05,
-      "ema9": 33.8988,
-      "sma50": 35.6494,
-      "sma200": 30.9836,
-      "ratio": 0.9509,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "ZWS",
-      "close": 45.99,
-      "ema9": 45.8349,
-      "sma50": 45.8318,
-      "sma200": 47.6017,
-      "ratio": 1.0001,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "ESNT",
-      "close": 64.86,
-      "ema9": 64.2665,
-      "sma50": 64.912,
-      "sma200": 63.5559,
-      "ratio": 0.9901,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "WAY",
-      "close": 27.99,
-      "ema9": 27.8301,
-      "sma50": 27.9275,
-      "sma200": 24.2522,
-      "ratio": 0.9965,
-      "daysOutside": 12
-    },
-    {
-      "symbol": "BNY",
-      "close": 141.84,
-      "ema9": 141.0282,
-      "sma50": 145.593,
-      "sma200": 144.5851,
-      "ratio": 0.9686,
+      "close": 257.93,
+      "ema9": 257.8036,
+      "sma50": 267.5012,
+      "sma200": 253.3119,
+      "ratio": 0.9637,
       "daysOutside": 13
     },
     {
-      "symbol": "LW",
-      "close": 50.49,
-      "ema9": 50.4773,
-      "sma50": 52.8998,
-      "sma200": 47.8569,
-      "ratio": 0.9542,
+      "symbol": "AIG",
+      "close": 77.29,
+      "ema9": 76.7266,
+      "sma50": 79.465,
+      "sma200": 77.2741,
+      "ratio": 0.9655,
+      "daysOutside": 13
+    },
+    {
+      "symbol": "HIG",
+      "close": 128.47,
+      "ema9": 128.2895,
+      "sma50": 133.3434,
+      "sma200": 134.5078,
+      "ratio": 0.9621,
+      "daysOutside": 13
+    },
+    {
+      "symbol": "CNA",
+      "close": 46.79,
+      "ema9": 46.4139,
+      "sma50": 47.4798,
+      "sma200": 47.558,
+      "ratio": 0.9776,
       "daysOutside": 13
     },
     {
       "symbol": "DAL",
-      "close": 83.14,
-      "ema9": 82.7893,
-      "sma50": 82.9468,
-      "sma200": 80.0395,
-      "ratio": 0.9981,
-      "daysOutside": 14
-    },
-    {
-      "symbol": "ARCC",
-      "close": 18.25,
-      "ema9": 18.1974,
-      "sma50": 18.7064,
-      "sma200": 18.8663,
-      "ratio": 0.9728,
-      "daysOutside": 14
-    },
-    {
-      "symbol": "OWL",
-      "close": 9.54,
-      "ema9": 9.3707,
-      "sma50": 9.4772,
-      "sma200": 9.7659,
-      "ratio": 0.9888,
-      "daysOutside": 14
+      "close": 84.47,
+      "ema9": 83.1254,
+      "sma50": 83.1436,
+      "sma200": 80.1576,
+      "ratio": 0.9998,
+      "daysOutside": 15
     },
     {
       "symbol": "MEOH",
-      "close": 61.96,
-      "ema9": 60.6239,
-      "sma50": 63.4284,
-      "sma200": 59.2235,
-      "ratio": 0.9558,
-      "daysOutside": 14
+      "close": 61.1,
+      "ema9": 60.7191,
+      "sma50": 63.3606,
+      "sma200": 59.2765,
+      "ratio": 0.9583,
+      "daysOutside": 15
     },
     {
       "symbol": "TRIN",
-      "close": 16.53,
-      "ema9": 16.3927,
-      "sma50": 16.9032,
-      "sma200": 16.9596,
-      "ratio": 0.9698,
-      "daysOutside": 14
-    },
-    {
-      "symbol": "AMP",
-      "close": 479.48,
-      "ema9": 477.5679,
-      "sma50": 493.1544,
-      "sma200": 493.6195,
-      "ratio": 0.9684,
+      "close": 16.48,
+      "ema9": 16.4102,
+      "sma50": 16.9156,
+      "sma200": 16.9711,
+      "ratio": 0.9701,
       "daysOutside": 15
     },
     {
       "symbol": "L",
-      "close": 106.18,
-      "ema9": 105.4656,
-      "sma50": 109.0252,
-      "sma200": 109.5239,
-      "ratio": 0.9674,
-      "daysOutside": 15
-    },
-    {
-      "symbol": "EQH",
-      "close": 50.65,
-      "ema9": 50.1802,
-      "sma50": 52.6522,
-      "sma200": 47.6541,
-      "ratio": 0.9531,
-      "daysOutside": 15
-    },
-    {
-      "symbol": "LNC",
-      "close": 39.76,
-      "ema9": 38.984,
-      "sma50": 40.0708,
-      "sma200": 39.3135,
-      "ratio": 0.9729,
-      "daysOutside": 15
-    },
-    {
-      "symbol": "TRNO",
-      "close": 65.13,
-      "ema9": 64.7519,
-      "sma50": 65.3586,
-      "sma200": 66.1137,
-      "ratio": 0.9907,
-      "daysOutside": 15
-    },
-    {
-      "symbol": "AXP",
-      "close": 305.86,
-      "ema9": 303.4643,
-      "sma50": 312.8174,
-      "sma200": 320.7236,
-      "ratio": 0.9701,
+      "close": 105.68,
+      "ema9": 105.5085,
+      "sma50": 108.9342,
+      "sma200": 109.5099,
+      "ratio": 0.9686,
       "daysOutside": 16
     },
     {
-      "symbol": "TJX",
-      "close": 141.18,
-      "ema9": 139.2709,
-      "sma50": 139.2842,
-      "sma200": 147.7321,
-      "ratio": 0.9999,
-      "daysOutside": 17
-    },
-    {
       "symbol": "DXCM",
-      "close": 82.13,
-      "ema9": 80.5674,
-      "sma50": 80.6988,
-      "sma200": 76.51,
-      "ratio": 0.9984,
-      "daysOutside": 17
-    },
-    {
-      "symbol": "KRC",
-      "close": 33.99,
-      "ema9": 33.8901,
-      "sma50": 35.0698,
-      "sma200": 34.9339,
-      "ratio": 0.9664,
-      "daysOutside": 17
-    },
-    {
-      "symbol": "HIW",
-      "close": 28.9,
-      "ema9": 28.8053,
-      "sma50": 29.8548,
-      "sma200": 28.6003,
-      "ratio": 0.9648,
-      "daysOutside": 17
-    },
-    {
-      "symbol": "PSO",
-      "close": 17,
-      "ema9": 16.9029,
-      "sma50": 17.1662,
-      "sma200": 15.9076,
-      "ratio": 0.9847,
-      "daysOutside": 19
-    },
-    {
-      "symbol": "WST",
-      "close": 379.02,
-      "ema9": 377.9399,
-      "sma50": 388.367,
-      "sma200": 341.702,
-      "ratio": 0.9732,
-      "daysOutside": 20
+      "close": 82.01,
+      "ema9": 80.8559,
+      "sma50": 80.6194,
+      "sma200": 76.5884,
+      "ratio": 1.0029,
+      "daysOutside": 18
     },
     {
       "symbol": "INGM",
-      "close": 27.07,
-      "ema9": 26.9293,
-      "sma50": 27.0612,
-      "sma200": 27.44,
-      "ratio": 0.9951,
-      "daysOutside": 20
-    },
-    {
-      "symbol": "ASH",
-      "close": 71.8,
-      "ema9": 71.7756,
-      "sma50": 72.973,
-      "sma200": 66.1749,
-      "ratio": 0.9836,
-      "daysOutside": 20
+      "close": 26.98,
+      "ema9": 26.9394,
+      "sma50": 27.0674,
+      "sma200": 27.4638,
+      "ratio": 0.9953,
+      "daysOutside": 21
     },
     {
       "symbol": "ISRG",
-      "close": 432.49,
-      "ema9": 428.4319,
-      "sma50": 431.1562,
-      "sma200": 418.5713,
-      "ratio": 0.9937,
-      "daysOutside": 22
+      "close": 429.76,
+      "ema9": 428.6976,
+      "sma50": 431.0878,
+      "sma200": 418.3028,
+      "ratio": 0.9945,
+      "daysOutside": 23
     },
     {
       "symbol": "DOCS",
-      "close": 30.27,
-      "ema9": 30.0031,
-      "sma50": 31.0986,
-      "sma200": 25.5889,
-      "ratio": 0.9648,
-      "daysOutside": 22
-    },
-    {
-      "symbol": "SLDE",
-      "close": 26.55,
-      "ema9": 26.1991,
-      "sma50": 26.1389,
-      "sma200": 21.839,
-      "ratio": 1.0023,
-      "daysOutside": 22
+      "close": 30.65,
+      "ema9": 30.1325,
+      "sma50": 31.0826,
+      "sma200": 25.6192,
+      "ratio": 0.9694,
+      "daysOutside": 23
     },
     {
       "symbol": "EOG",
-      "close": 150.44,
-      "ema9": 146.1719,
-      "sma50": 150.8136,
-      "sma200": 142.9973,
-      "ratio": 0.9692,
-      "daysOutside": 23
+      "close": 149.46,
+      "ema9": 146.8295,
+      "sma50": 150.6498,
+      "sma200": 143.072,
+      "ratio": 0.9746,
+      "daysOutside": 24
     },
     {
       "symbol": "CNC",
-      "close": 65.18,
-      "ema9": 63.7183,
-      "sma50": 66.484,
-      "sma200": 60.0777,
-      "ratio": 0.9584,
-      "daysOutside": 23
+      "close": 64.22,
+      "ema9": 63.8186,
+      "sma50": 66.3958,
+      "sma200": 60.225,
+      "ratio": 0.9612,
+      "daysOutside": 24
     },
     {
       "symbol": "GDDY",
-      "close": 105.38,
-      "ema9": 103.5144,
-      "sma50": 106.4338,
-      "sma200": 94.2209,
-      "ratio": 0.9726,
-      "daysOutside": 23
+      "close": 105.48,
+      "ema9": 103.9075,
+      "sma50": 106.4094,
+      "sma200": 94.3378,
+      "ratio": 0.9765,
+      "daysOutside": 24
     },
     {
       "symbol": "COP",
-      "close": 139.56,
-      "ema9": 134.8588,
-      "sma50": 138.2332,
-      "sma200": 126.7346,
-      "ratio": 0.9756,
-      "daysOutside": 24
-    },
-    {
-      "symbol": "MNST",
-      "close": 44.31,
-      "ema9": 44.1687,
-      "sma50": 44.8778,
-      "sma200": 43.8914,
-      "ratio": 0.9842,
-      "daysOutside": 24
-    },
-    {
-      "symbol": "ELV",
-      "close": 394.92,
-      "ema9": 383.4049,
-      "sma50": 402.7374,
-      "sma200": 385.405,
-      "ratio": 0.952,
+      "close": 138.39,
+      "ema9": 135.5651,
+      "sma50": 138.0962,
+      "sma200": 126.82,
+      "ratio": 0.9817,
       "daysOutside": 25
     },
     {
-      "symbol": "WFC",
-      "close": 79.33,
-      "ema9": 78.6576,
-      "sma50": 81.3296,
-      "sma200": 82.4972,
-      "ratio": 0.9671,
+      "symbol": "ELV",
+      "close": 392.07,
+      "ema9": 385.1379,
+      "sma50": 401.9742,
+      "sma200": 385.905,
+      "ratio": 0.9581,
       "daysOutside": 26
     },
     {
       "symbol": "MFC",
-      "close": 41.05,
-      "ema9": 40.6317,
-      "sma50": 42.6656,
-      "sma200": 41.145,
-      "ratio": 0.9523,
-      "daysOutside": 26
+      "close": 40.78,
+      "ema9": 40.6614,
+      "sma50": 42.6,
+      "sma200": 41.1784,
+      "ratio": 0.9545,
+      "daysOutside": 27
     },
     {
-      "symbol": "GLBE",
-      "close": 38.04,
-      "ema9": 37.8047,
-      "sma50": 39.2442,
-      "sma200": 36.3516,
-      "ratio": 0.9633,
-      "daysOutside": 26
+      "symbol": "VEEV",
+      "close": 277.95,
+      "ema9": 274.2004,
+      "sma50": 287.2246,
+      "sma200": 227.1427,
+      "ratio": 0.9547,
+      "daysOutside": 27
     },
     {
       "symbol": "CVX",
-      "close": 215.13,
-      "ema9": 208.3621,
-      "sma50": 214.0284,
-      "sma200": 199.2456,
-      "ratio": 0.9735,
-      "daysOutside": 27
-    },
-    {
-      "symbol": "MRK",
-      "close": 138.08,
-      "ema9": 137.892,
-      "sma50": 142.185,
-      "sma200": 131.6937,
-      "ratio": 0.9698,
-      "daysOutside": 27
+      "close": 213.12,
+      "ema9": 209.3137,
+      "sma50": 213.8034,
+      "sma200": 199.327,
+      "ratio": 0.979,
+      "daysOutside": 28
     },
     {
       "symbol": "PM",
-      "close": 185.67,
-      "ema9": 183.6455,
-      "sma50": 191.5622,
-      "sma200": 183.8685,
-      "ratio": 0.9587,
-      "daysOutside": 27
+      "close": 184.48,
+      "ema9": 183.8124,
+      "sma50": 191.2308,
+      "sma200": 183.917,
+      "ratio": 0.9612,
+      "daysOutside": 28
     },
     {
       "symbol": "TTE",
-      "close": 86.13,
-      "ema9": 84.3206,
-      "sma50": 87.5694,
-      "sma200": 87.5238,
-      "ratio": 0.9629,
-      "daysOutside": 27
+      "close": 85.46,
+      "ema9": 84.5484,
+      "sma50": 87.4796,
+      "sma200": 87.5368,
+      "ratio": 0.9665,
+      "daysOutside": 28
     },
     {
       "symbol": "DB",
-      "close": 33,
-      "ema9": 32.4545,
-      "sma50": 33.2866,
-      "sma200": 34.1612,
-      "ratio": 0.975,
-      "daysOutside": 27
-    },
-    {
-      "symbol": "JPM",
-      "close": 311.19,
-      "ema9": 308.1228,
-      "sma50": 323.4184,
-      "sma200": 326.3749,
-      "ratio": 0.9527,
+      "close": 32.72,
+      "ema9": 32.5076,
+      "sma50": 33.3084,
+      "sma200": 34.1761,
+      "ratio": 0.976,
       "daysOutside": 28
     },
     {
       "symbol": "FMS",
-      "close": 21.56,
-      "ema9": 21.2472,
-      "sma50": 21.4372,
-      "sma200": 22.4874,
-      "ratio": 0.9911,
-      "daysOutside": 28
-    },
-    {
-      "symbol": "REXR",
-      "close": 37.42,
-      "ema9": 36.8199,
-      "sma50": 36.9206,
-      "sma200": 36.1316,
-      "ratio": 0.9973,
-      "daysOutside": 28
-    },
-    {
-      "symbol": "USA",
-      "close": 5.67,
-      "ema9": 5.6374,
-      "sma50": 5.779,
-      "sma200": 5.8089,
-      "ratio": 0.9755,
-      "daysOutside": 28
-    },
-    {
-      "symbol": "BBDC",
-      "close": 8.25,
-      "ema9": 8.1863,
-      "sma50": 8.3716,
-      "sma200": 8.5808,
-      "ratio": 0.9779,
-      "daysOutside": 28
+      "close": 21.38,
+      "ema9": 21.2738,
+      "sma50": 21.426,
+      "sma200": 22.4793,
+      "ratio": 0.9929,
+      "daysOutside": 29
     },
     {
       "symbol": "XOM",
-      "close": 162.84,
-      "ema9": 158.662,
-      "sma50": 165.4588,
-      "sma200": 157.7636,
-      "ratio": 0.9589,
-      "daysOutside": 29
+      "close": 161.81,
+      "ema9": 159.2916,
+      "sma50": 165.1294,
+      "sma200": 157.7865,
+      "ratio": 0.9646,
+      "daysOutside": 30
     },
     {
       "symbol": "SHEL",
-      "close": 99.25,
-      "ema9": 96.8831,
-      "sma50": 98.754,
-      "sma200": 91.8332,
-      "ratio": 0.9811,
-      "daysOutside": 29
-    },
-    {
-      "symbol": "NLST",
-      "close": 6.52,
-      "ema9": 5.652,
-      "sma50": 5.4594,
-      "sma200": 3.9666,
-      "ratio": 1.0353,
-      "daysOutside": 29
-    },
-    {
-      "symbol": "OPLN",
-      "close": 36.53,
-      "ema9": 35.9923,
-      "sma50": 35.8652,
-      "sma200": 35.4352,
-      "ratio": 1.0035,
-      "daysOutside": 31
+      "close": 98.8,
+      "ema9": 97.2665,
+      "sma50": 98.6336,
+      "sma200": 91.8748,
+      "ratio": 0.9861,
+      "daysOutside": 30
     },
     {
       "symbol": "HALO",
-      "close": 103.17,
-      "ema9": 102.137,
-      "sma50": 107.0116,
-      "sma200": 89.3252,
-      "ratio": 0.9544,
-      "daysOutside": 32
+      "close": 103.04,
+      "ema9": 102.3176,
+      "sma50": 106.6224,
+      "sma200": 89.519,
+      "ratio": 0.9596,
+      "daysOutside": 33
     },
     {
       "symbol": "BP",
-      "close": 44.27,
-      "ema9": 43.1948,
-      "sma50": 45.0864,
-      "sma200": 44.113,
-      "ratio": 0.958,
-      "daysOutside": 33
+      "close": 44.06,
+      "ema9": 43.3678,
+      "sma50": 44.9788,
+      "sma200": 44.1188,
+      "ratio": 0.9642,
+      "daysOutside": 34
+    },
+    {
+      "symbol": "CNQ",
+      "close": 46.29,
+      "ema9": 45.7847,
+      "sma50": 48.1934,
+      "sma200": 47.1901,
+      "ratio": 0.95,
+      "daysOutside": 34
     },
     {
       "symbol": "SU",
-      "close": 69.08,
-      "ema9": 67.3667,
-      "sma50": 69.4686,
-      "sma200": 65.9791,
-      "ratio": 0.9697,
-      "daysOutside": 33
+      "close": 68.48,
+      "ema9": 67.5893,
+      "sma50": 69.2704,
+      "sma200": 66.0184,
+      "ratio": 0.9757,
+      "daysOutside": 34
+    },
+    {
+      "symbol": "CGNT",
+      "close": 9.03,
+      "ema9": 8.506,
+      "sma50": 8.4609,
+      "sma200": 8.8679,
+      "ratio": 1.0053,
+      "daysOutside": 34
     },
     {
       "symbol": "PAA",
-      "close": 24.66,
-      "ema9": 24.2446,
-      "sma50": 24.5372,
-      "sma200": 23.602,
-      "ratio": 0.9881,
-      "daysOutside": 34
+      "close": 24.74,
+      "ema9": 24.3437,
+      "sma50": 24.527,
+      "sma200": 23.6195,
+      "ratio": 0.9925,
+      "daysOutside": 35
     },
     {
       "symbol": "RNG",
-      "close": 72.03,
-      "ema9": 70.8858,
-      "sma50": 74.2496,
-      "sma200": 57.415,
-      "ratio": 0.9547,
-      "daysOutside": 34
+      "close": 71.75,
+      "ema9": 71.0587,
+      "sma50": 74.1008,
+      "sma200": 57.5869,
+      "ratio": 0.9589,
+      "daysOutside": 35
     },
     {
       "symbol": "STNG",
-      "close": 84.79,
-      "ema9": 80.7822,
-      "sma50": 81.3962,
-      "sma200": 79.3876,
-      "ratio": 0.9925,
-      "daysOutside": 34
+      "close": 83.85,
+      "ema9": 81.3958,
+      "sma50": 81.4572,
+      "sma200": 79.4648,
+      "ratio": 0.9992,
+      "daysOutside": 35
     },
     {
       "symbol": "PSX",
-      "close": 261.85,
-      "ema9": 251.2815,
-      "sma50": 256.057,
-      "sma200": 218.0162,
-      "ratio": 0.9813,
-      "daysOutside": 35
+      "close": 260.14,
+      "ema9": 253.0532,
+      "sma50": 255.4488,
+      "sma200": 218.4495,
+      "ratio": 0.9906,
+      "daysOutside": 36
     },
     {
       "symbol": "STLD",
-      "close": 229.78,
-      "ema9": 220.9719,
-      "sma50": 227.471,
-      "sma200": 230.8897,
-      "ratio": 0.9714,
-      "daysOutside": 35
+      "close": 223.48,
+      "ema9": 221.4735,
+      "sma50": 227.0372,
+      "sma200": 231.1357,
+      "ratio": 0.9755,
+      "daysOutside": 36
     },
     {
       "symbol": "TRMB",
-      "close": 57.79,
-      "ema9": 56.7312,
-      "sma50": 56.989,
-      "sma200": 58.2413,
-      "ratio": 0.9955,
-      "daysOutside": 35
+      "close": 57.08,
+      "ema9": 56.8009,
+      "sma50": 56.9316,
+      "sma200": 58.1937,
+      "ratio": 0.9977,
+      "daysOutside": 36
     },
     {
       "symbol": "PAGP",
       "close": 26.33,
-      "ema9": 25.9186,
-      "sma50": 26.3614,
-      "sma200": 25.509,
-      "ratio": 0.9832,
-      "daysOutside": 35
+      "ema9": 26.0009,
+      "sma50": 26.3418,
+      "sma200": 25.5253,
+      "ratio": 0.9871,
+      "daysOutside": 36
     },
     {
       "symbol": "JCI",
-      "close": 141.5,
-      "ema9": 140.8887,
-      "sma50": 141.5658,
-      "sma200": 142.6746,
-      "ratio": 0.9952,
-      "daysOutside": 36
-    },
-    {
-      "symbol": "NWSA",
-      "close": 26.63,
-      "ema9": 26.495,
-      "sma50": 27.2398,
-      "sma200": 27.2872,
-      "ratio": 0.9727,
-      "daysOutside": 36
-    },
-    {
-      "symbol": "NE",
-      "close": 42.52,
-      "ema9": 41.4976,
-      "sma50": 41.5748,
-      "sma200": 44.47,
-      "ratio": 0.9981,
-      "daysOutside": 36
-    },
-    {
-      "symbol": "GTE",
-      "close": 10.02,
-      "ema9": 9.8534,
-      "sma50": 9.8914,
-      "sma200": 8.9405,
-      "ratio": 0.9962,
-      "daysOutside": 36
+      "close": 141.53,
+      "ema9": 141.0169,
+      "sma50": 141.432,
+      "sma200": 142.7238,
+      "ratio": 0.9971,
+      "daysOutside": 37
     },
     {
       "symbol": "VLO",
-      "close": 377.71,
-      "ema9": 362.1197,
-      "sma50": 364.6668,
-      "sma200": 315.9963,
-      "ratio": 0.993,
-      "daysOutside": 37
+      "close": 375.14,
+      "ema9": 364.7238,
+      "sma50": 363.5034,
+      "sma200": 316.7092,
+      "ratio": 1.0034,
+      "daysOutside": 38
     },
     {
       "symbol": "DVN",
-      "close": 44.12,
-      "ema9": 42.7514,
-      "sma50": 44.6484,
-      "sma200": 46.1129,
-      "ratio": 0.9575,
-      "daysOutside": 37
+      "close": 44.03,
+      "ema9": 43.0071,
+      "sma50": 44.5106,
+      "sma200": 46.0998,
+      "ratio": 0.9662,
+      "daysOutside": 38
     },
     {
-      "symbol": "PTEN",
-      "close": 11.22,
-      "ema9": 10.7486,
-      "sma50": 10.7404,
-      "sma200": 10.9908,
-      "ratio": 1.0008,
-      "daysOutside": 37
+      "symbol": "DDOG",
+      "close": 202.44,
+      "ema9": 195.8095,
+      "sma50": 198.442,
+      "sma200": 210.9987,
+      "ratio": 0.9867,
+      "daysOutside": 39
     },
     {
       "symbol": "LOGI",
-      "close": 100.04,
-      "ema9": 98.1085,
-      "sma50": 99.7196,
-      "sma200": 101.1626,
-      "ratio": 0.9838,
-      "daysOutside": 39
-    },
-    {
-      "symbol": "TWST",
-      "close": 123.05,
-      "ema9": 121.8511,
-      "sma50": 124.0586,
-      "sma200": 103.1703,
-      "ratio": 0.9822,
-      "daysOutside": 39
-    },
-    {
-      "symbol": "BWLP",
-      "close": 24.41,
-      "ema9": 23.2528,
-      "sma50": 23.1868,
-      "sma200": 21.6314,
-      "ratio": 1.0028,
-      "daysOutside": 39
-    },
-    {
-      "symbol": "WNC",
-      "close": 11.51,
-      "ema9": 11.0925,
-      "sma50": 11.4064,
-      "sma200": 10.9835,
-      "ratio": 0.9725,
-      "daysOutside": 39
-    },
-    {
-      "symbol": "SCI",
-      "close": 75.29,
-      "ema9": 74.6949,
-      "sma50": 75.1758,
-      "sma200": 78.3889,
-      "ratio": 0.9936,
+      "close": 99.8,
+      "ema9": 98.4468,
+      "sma50": 99.5686,
+      "sma200": 101.1882,
+      "ratio": 0.9887,
       "daysOutside": 40
     },
     {
+      "symbol": "WNC",
+      "close": 11.19,
+      "ema9": 11.112,
+      "sma50": 11.385,
+      "sma200": 10.9986,
+      "ratio": 0.976,
+      "daysOutside": 40
+    },
+    {
+      "symbol": "SCI",
+      "close": 74.91,
+      "ema9": 74.7379,
+      "sma50": 75.0584,
+      "sma200": 78.3661,
+      "ratio": 0.9957,
+      "daysOutside": 41
+    },
+    {
       "symbol": "NWS",
-      "close": 30.11,
-      "ema9": 29.933,
-      "sma50": 30.2494,
-      "sma200": 30.7649,
-      "ratio": 0.9895,
-      "daysOutside": 42
+      "close": 30.01,
+      "ema9": 29.9484,
+      "sma50": 30.1916,
+      "sma200": 30.7782,
+      "ratio": 0.9919,
+      "daysOutside": 43
     },
     {
       "symbol": "UGP",
-      "close": 5.79,
-      "ema9": 5.6232,
-      "sma50": 5.797,
-      "sma200": 6.0392,
-      "ratio": 0.97,
-      "daysOutside": 42
+      "close": 5.75,
+      "ema9": 5.6485,
+      "sma50": 5.7566,
+      "sma200": 6.0432,
+      "ratio": 0.9812,
+      "daysOutside": 43
     },
     {
-      "symbol": "LPG",
-      "close": 51.26,
-      "ema9": 49.2652,
-      "sma50": 48.7274,
-      "sma200": 45.1116,
-      "ratio": 1.011,
-      "daysOutside": 42
+      "symbol": "PARR",
+      "close": 65.69,
+      "ema9": 65.0281,
+      "sma50": 67.952,
+      "sma200": 68.97,
+      "ratio": 0.957,
+      "daysOutside": 44
     },
     {
       "symbol": "HPE",
-      "close": 49.1,
-      "ema9": 48.48,
-      "sma50": 48.7386,
-      "sma200": 45.731,
-      "ratio": 0.9947,
-      "daysOutside": 45
-    },
-    {
-      "symbol": "SFL",
-      "close": 12.04,
-      "ema9": 11.4539,
-      "sma50": 11.3576,
-      "sma200": 11.6785,
-      "ratio": 1.0085,
-      "daysOutside": 48
+      "close": 49.44,
+      "ema9": 48.672,
+      "sma50": 48.61,
+      "sma200": 45.8689,
+      "ratio": 1.0013,
+      "daysOutside": 46
     },
     {
       "symbol": "DELL",
-      "close": 357.18,
-      "ema9": 351.9177,
-      "sma50": 365.1868,
-      "sma200": 373.9033,
-      "ratio": 0.9637,
-      "daysOutside": 49
-    },
-    {
-      "symbol": "SNOW",
-      "close": 303.62,
-      "ema9": 295.5515,
-      "sma50": 293.6342,
-      "sma200": 259.7145,
-      "ratio": 1.0065,
-      "daysOutside": 49
-    },
-    {
-      "symbol": "OMER",
-      "close": 15.66,
-      "ema9": 15.2257,
-      "sma50": 15.8162,
-      "sma200": 14.2446,
-      "ratio": 0.9627,
-      "daysOutside": 49
-    },
-    {
-      "symbol": "MRX",
-      "close": 62.29,
-      "ema9": 62.1088,
-      "sma50": 65.1598,
-      "sma200": 61.9985,
-      "ratio": 0.9532,
+      "close": 359.36,
+      "ema9": 353.4062,
+      "sma50": 363.2652,
+      "sma200": 374.9174,
+      "ratio": 0.9729,
       "daysOutside": 50
     },
     {
-      "symbol": "DRTS",
-      "close": 12.68,
-      "ema9": 12.5547,
-      "sma50": 12.6511,
-      "sma200": 11.6574,
-      "ratio": 0.9924,
-      "daysOutside": 53
+      "symbol": "OMER",
+      "close": 15.52,
+      "ema9": 15.2846,
+      "sma50": 15.7996,
+      "sma200": 14.2665,
+      "ratio": 0.9674,
+      "daysOutside": 50
     },
     {
       "symbol": "MFG",
-      "close": 9.37,
-      "ema9": 9.2962,
-      "sma50": 9.5978,
-      "sma200": 9.6849,
-      "ratio": 0.9686,
-      "daysOutside": 54
-    },
-    {
-      "symbol": "NTR",
-      "close": 67.42,
-      "ema9": 66.7062,
-      "sma50": 68.0764,
-      "sma200": 70.2389,
-      "ratio": 0.9799,
-      "daysOutside": 61
+      "close": 9.31,
+      "ema9": 9.299,
+      "sma50": 9.5826,
+      "sma200": 9.6924,
+      "ratio": 0.9704,
+      "daysOutside": 55
     },
     {
       "symbol": "HTGC",
-      "close": 16.13,
-      "ema9": 15.8529,
-      "sma50": 15.8946,
-      "sma200": 16.0205,
-      "ratio": 0.9974,
-      "daysOutside": 61
-    },
-    {
-      "symbol": "MAN",
-      "close": 44.46,
-      "ema9": 44.3178,
-      "sma50": 45.2772,
-      "sma200": 42.8868,
-      "ratio": 0.9788,
-      "daysOutside": 63
-    },
-    {
-      "symbol": "MT",
-      "close": 61.27,
-      "ema9": 60.419,
-      "sma50": 60.6094,
-      "sma200": 64.078,
-      "ratio": 0.9969,
-      "daysOutside": 64
-    },
-    {
-      "symbol": "HP",
-      "close": 36.11,
-      "ema9": 35.2991,
-      "sma50": 36.1536,
-      "sma200": 37.5475,
-      "ratio": 0.9764,
-      "daysOutside": 64
+      "close": 15.92,
+      "ema9": 15.8663,
+      "sma50": 15.8916,
+      "sma200": 16.0298,
+      "ratio": 0.9984,
+      "daysOutside": 62
     },
     {
       "symbol": "ET",
-      "close": 19.47,
-      "ema9": 19.2689,
-      "sma50": 19.3976,
-      "sma200": 19.8252,
-      "ratio": 0.9934,
-      "daysOutside": 66
+      "close": 19.52,
+      "ema9": 19.3191,
+      "sma50": 19.3858,
+      "sma200": 19.8291,
+      "ratio": 0.9966,
+      "daysOutside": 67
     },
     {
       "symbol": "WES",
-      "close": 42.27,
-      "ema9": 41.8987,
-      "sma50": 42.2834,
-      "sma200": 44.1832,
-      "ratio": 0.9909,
-      "daysOutside": 69
-    },
-    {
-      "symbol": "GPC",
-      "close": 118.22,
-      "ema9": 118.1535,
-      "sma50": 121.985,
-      "sma200": 118.388,
-      "ratio": 0.9686,
-      "daysOutside": 69
-    },
-    {
-      "symbol": "DASH",
-      "close": 174.42,
-      "ema9": 173.9627,
-      "sma50": 174.1255,
-      "sma200": 180.2365,
-      "ratio": 0.9991,
-      "daysOutside": 72
-    },
-    {
-      "symbol": "XIFR",
-      "close": 10.76,
-      "ema9": 8.0767,
-      "sma50": 7.4254,
-      "sma200": 10.2871,
-      "ratio": 1.0877,
-      "daysOutside": 77
+      "close": 42.11,
+      "ema9": 41.9409,
+      "sma50": 42.2384,
+      "sma200": 44.1887,
+      "ratio": 0.993,
+      "daysOutside": 70
     },
     {
       "symbol": "MGA",
-      "close": 61.31,
-      "ema9": 60.8308,
-      "sma50": 62.4932,
-      "sma200": 63.4742,
-      "ratio": 0.9734,
-      "daysOutside": 82
+      "close": 60.85,
+      "ema9": 60.8346,
+      "sma50": 62.4016,
+      "sma200": 63.4982,
+      "ratio": 0.9749,
+      "daysOutside": 83
     }
   ]
 }
