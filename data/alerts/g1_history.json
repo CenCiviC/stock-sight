@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:50:53.621Z",
+  "updatedAt": "2027-01-01T11:03:09.307Z",
   "keepDays": 120,
   "entries": [
     {
@@ -547,40 +547,6 @@
       "votes": 0,
       "gcDays": 237,
       "signalDate": "2026-09-16",
-      "backfilled": true
-    },
-    {
-      "symbol": "DAVE",
-      "close": 372.85,
-      "ema9": 359.6938,
-      "ema21": 359.4271,
-      "atrPct": 6.55,
-      "declinePct": 34.1,
-      "baseDays": 144,
-      "extPct": 3.73,
-      "belowDays": 1,
-      "atrRank252": 40.9,
-      "vexp63": 1.27,
-      "votes": 1,
-      "gcDays": 87,
-      "signalDate": "2026-09-02",
-      "backfilled": true
-    },
-    {
-      "symbol": "CENX",
-      "close": 47.28,
-      "ema9": 45.9954,
-      "ema21": 45.9879,
-      "atrPct": 6.18,
-      "declinePct": 42.6,
-      "baseDays": 248,
-      "extPct": 2.81,
-      "belowDays": 10,
-      "atrRank252": 50.8,
-      "vexp63": 0.87,
-      "votes": 0,
-      "gcDays": null,
-      "signalDate": "2026-09-02",
       "backfilled": true
     }
   ]
